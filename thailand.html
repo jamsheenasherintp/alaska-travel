@@ -1,0 +1,1658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thailand Travel Package | ALASKA Travels & Consultancy</title>
+<meta name="description" content="Explore Thailand with ALASKA Travels & Consultancy — Bangkok, Phuket, Krabi, Pattaya and unforgettable tropical experiences.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+
+
+        /* =====================================================
+           RESET
+        ===================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "DM Sans", sans-serif;
+            background: #f8f6f1;
+            color: #152332;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        img {
+            width: 100%;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button,
+        input,
+        textarea,
+        select {
+            font-family: inherit;
+        }
+
+        .container {
+            width: min(1240px, 90%);
+            margin: auto;
+        }
+
+
+        /* =====================================================
+           VARIABLES
+        ===================================================== */
+
+        :root {
+            --navy: #102333;
+            --navy-light: #1a3448;
+            --gold: #b79254;
+            --gold-light: #d7bd8a;
+            --cream: #f8f6f1;
+            --ivory: #fffdf8;
+            --text: #152332;
+            --muted: #77766f;
+            --border: rgba(16, 35, 51, 0.12);
+        }
+
+
+        /* =====================================================
+           HEADER
+        ===================================================== */
+
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+
+            background: rgba(255, 253, 248, 0.93);
+            backdrop-filter: blur(18px);
+
+            border-bottom: 1px solid rgba(16, 35, 51, 0.08);
+
+            transition: 0.4s ease;
+        }
+
+        .nav {
+            height: 88px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            width: 155px;
+            height: auto;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 38px;
+
+            list-style: none;
+        }
+
+        .nav-menu a {
+            position: relative;
+
+            font-size: 13px;
+            font-weight: 600;
+
+            color: var(--navy);
+
+            letter-spacing: 0.5px;
+        }
+
+        .nav-menu a::after {
+            content: "";
+
+            position: absolute;
+
+            left: 0;
+            bottom: -7px;
+
+            width: 0;
+            height: 1px;
+
+            background: var(--gold);
+
+            transition: 0.3s ease;
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            padding: 12px 22px;
+
+            background: var(--navy);
+            color: white !important;
+
+            border-radius: 2px;
+
+            letter-spacing: 1px !important;
+        }
+
+        .nav-cta::after {
+            display: none;
+        }
+
+        .nav-cta:hover {
+            background: var(--gold);
+        }
+
+        .menu-toggle {
+            display: none;
+
+            border: none;
+            background: none;
+
+            font-size: 28px;
+            color: var(--navy);
+
+            cursor: pointer;
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .hero {
+            position: relative;
+
+            min-height: 100vh;
+
+            display: flex;
+            align-items: center;
+
+            background-image:
+                linear-gradient(
+                    90deg,
+                    rgba(8, 22, 34, 0.82) 0%,
+                    rgba(8, 22, 34, 0.56) 45%,
+                    rgba(8, 22, 34, 0.18) 100%
+                ),
+                url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=2400&q=95");
+
+            background-size: cover;
+            background-position: center;
+
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 760px;
+
+            padding-top: 70px;
+        }
+
+        .hero-eyebrow {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+
+            margin-bottom: 26px;
+
+            color: var(--gold-light);
+
+            font-size: 12px;
+            font-weight: 700;
+
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .hero-eyebrow::before {
+            content: "";
+
+            width: 45px;
+            height: 1px;
+
+            background: var(--gold-light);
+        }
+
+        .hero h1 {
+            font-family: "Playfair Display", serif;
+
+            font-size: clamp(52px, 7vw, 94px);
+
+            line-height: 1.02;
+
+            font-weight: 600;
+
+            margin-bottom: 28px;
+        }
+
+        .hero h1 em {
+            color: var(--gold-light);
+            font-style: normal;
+        }
+
+        .hero-description {
+            max-width: 590px;
+
+            color: rgba(255,255,255,0.82);
+
+            font-size: 17px;
+            font-weight: 300;
+
+            margin-bottom: 38px;
+        }
+
+        .hero-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+
+            flex-wrap: wrap;
+        }
+
+        .primary-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            padding: 15px 28px;
+
+            background: var(--gold);
+            color: white;
+
+            font-size: 12px;
+            font-weight: 700;
+
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+
+            border: 1px solid var(--gold);
+
+            transition: 0.3s ease;
+        }
+
+        .primary-button:hover {
+            background: #9f793e;
+            transform: translateY(-2px);
+        }
+
+        .outline-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            padding: 15px 28px;
+
+            color: white;
+
+            border: 1px solid rgba(255,255,255,0.55);
+
+            font-size: 12px;
+            font-weight: 700;
+
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+
+            transition: 0.3s ease;
+        }
+
+        .outline-button:hover {
+            background: white;
+            color: var(--navy);
+        }
+
+        .hero-bottom {
+            position: absolute;
+
+            bottom: 35px;
+            left: 0;
+
+            width: 100%;
+        }
+
+        .hero-bottom-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .scroll-text {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            font-size: 10px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+
+            color: rgba(255,255,255,0.65);
+        }
+
+        .scroll-line {
+            width: 45px;
+            height: 1px;
+
+            background: rgba(255,255,255,0.5);
+        }
+
+        .hero-contact {
+            font-size: 12px;
+            color: rgba(255,255,255,0.75);
+        }
+
+
+        /* =====================================================
+           INTRO STRIP
+        ===================================================== */
+
+        .intro-strip {
+            background: var(--navy);
+            color: white;
+
+            padding: 24px 0;
+        }
+
+        .intro-strip-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+
+            border-left: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .intro-item {
+            padding: 5px 28px;
+
+            border-right: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .intro-item-number {
+            color: var(--gold-light);
+
+            font-family: "Playfair Display", serif;
+
+            font-size: 25px;
+        }
+
+        .intro-item span {
+            display: block;
+
+            color: rgba(255,255,255,0.62);
+
+            font-size: 11px;
+
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+
+        /* =====================================================
+           GENERAL SECTIONS
+        ===================================================== */
+
+        .section {
+            padding: 120px 0;
+        }
+
+        .section-header {
+            max-width: 720px;
+
+            margin-bottom: 65px;
+        }
+
+        .section-header.center {
+            margin-left: auto;
+            margin-right: auto;
+
+            text-align: center;
+        }
+
+        .section-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+
+            color: var(--gold);
+
+            font-size: 11px;
+            font-weight: 700;
+
+            letter-spacing: 3px;
+            text-transform: uppercase;
+
+            margin-bottom: 17px;
+        }
+
+        .section-label::before {
+            content: "";
+
+            width: 32px;
+            height: 1px;
+
+            background: var(--gold);
+        }
+
+        .section-header.center .section-label::before {
+            display: none;
+        }
+
+        .section-header h2 {
+            font-family: "Playfair Display", serif;
+
+            font-size: clamp(38px, 5vw, 60px);
+
+            line-height: 1.15;
+
+            font-weight: 500;
+
+            color: var(--navy);
+
+            margin-bottom: 18px;
+        }
+
+        .section-header p {
+            color: var(--muted);
+
+            font-size: 15px;
+        }
+
+
+        /* =====================================================
+           STORY SECTION
+        ===================================================== */
+
+        .story {
+            background: var(--ivory);
+        }
+
+        .story-grid {
+            display: grid;
+
+            grid-template-columns: 1.05fr 0.95fr;
+
+            gap: 85px;
+
+            align-items: center;
+        }
+
+        .story-image {
+            position: relative;
+        }
+
+        .story-image img {
+            height: 620px;
+
+            object-fit: cover;
+        }
+
+        .story-image::after {
+            content: "";
+
+            position: absolute;
+
+            top: 24px;
+            left: 24px;
+
+            width: 100%;
+            height: 100%;
+
+            border: 1px solid var(--gold);
+
+            z-index: 0;
+        }
+
+        .story-image img {
+            position: relative;
+            z-index: 1;
+        }
+
+        .story-content {
+            padding-right: 20px;
+        }
+
+        .story-content h2 {
+            font-family: "Playfair Display", serif;
+
+            font-size: clamp(40px, 5vw, 58px);
+
+            line-height: 1.15;
+
+            font-weight: 500;
+
+            color: var(--navy);
+
+            margin-bottom: 25px;
+        }
+
+        .story-content p {
+            color: var(--muted);
+
+            font-size: 15px;
+
+            margin-bottom: 18px;
+        }
+
+        .story-signature {
+            margin-top: 30px;
+
+            padding-top: 24px;
+
+            border-top: 1px solid var(--border);
+        }
+
+        .story-signature strong {
+            display: block;
+
+            font-family: "Playfair Display", serif;
+
+            font-size: 20px;
+
+            color: var(--navy);
+        }
+
+        .story-signature span {
+            color: var(--gold);
+
+            font-size: 11px;
+
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+
+        /* =====================================================
+           SERVICES
+        ===================================================== */
+
+        .services {
+            background: #f2efe8;
+        }
+
+        .services-grid {
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            gap: 1px;
+
+            background: var(--border);
+
+            border: 1px solid var(--border);
+        }
+
+        .service-card {
+            position: relative;
+
+            background: var(--ivory);
+
+            padding: 40px 32px;
+
+            min-height: 300px;
+
+            display: flex;
+            flex-direction: column;
+
+            transition: 0.35s ease;
+        }
+
+        .service-card:hover {
+            background: var(--navy);
+            color: white;
+        }
+
+        .service-number {
+            color: var(--gold);
+
+            font-family: "Playfair Display", serif;
+
+            font-size: 14px;
+
+            margin-bottom: 32px;
+        }
+
+        .service-symbol {
+            width: 48px;
+            height: 48px;
+
+            display: grid;
+            place-items: center;
+
+            border: 1px solid var(--gold);
+
+            color: var(--gold);
+
+            font-size: 19px;
+
+            margin-bottom: 24px;
+
+            transition: 0.35s ease;
+        }
+
+        .service-card h3 {
+            font-family: "Playfair Display", serif;
+
+            font-size: 23px;
+
+            font-weight: 500;
+
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            color: var(--muted);
+
+            font-size: 13px;
+
+            line-height: 1.8;
+
+            transition: 0.35s ease;
+        }
+
+        .service-card:hover p {
+            color: rgba(255,255,255,0.65);
+        }
+
+        .service-link {
+            margin-top: auto;
+            padding-top: 25px;
+
+            color: var(--gold);
+
+            font-size: 10px;
+            font-weight: 700;
+
+            letter-spacing: 2px;
+
+            text-transform: uppercase;
+        }
+
+
+        /* =====================================================
+           DESTINATIONS
+        ===================================================== */
+
+        .destinations {
+            background: var(--ivory);
+        }
+
+        .destination-grid {
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 24px;
+        }
+
+        .destination-card {
+            position: relative;
+
+            overflow: hidden;
+
+            background: var(--navy);
+
+            min-height: 440px;
+        }
+
+        .destination-card.large {
+            grid-column: span 2;
+        }
+
+        .destination-image {
+            position: absolute;
+
+            inset: 0;
+        }
+
+        .destination-image img {
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+
+            transition: transform 0.8s ease;
+        }
+
+        .destination-card:hover .destination-image img {
+            transform: scale(1.06);
+        }
+
+        .destination-overlay {
+            position: absolute;
+
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    to top,
+                    rgba(6,18,28,0.92),
+                    rgba(6,18,28,0.05) 65%
+                );
+        }
+
+        .destination-content {
+            position: absolute;
+
+            left: 30px;
+            right: 30px;
+            bottom: 28px;
+
+            color: white;
+        }
+
+        .destination-country {
+            color: var(--gold-light);
+
+            font-size: 10px;
+            font-weight: 700;
+
+            letter-spacing: 3px;
+
+            text-transform: uppercase;
+
+            margin-bottom: 7px;
+        }
+
+        .destination-content h3 {
+            font-family: "Playfair Display", serif;
+
+            font-size: 35px;
+
+            font-weight: 500;
+
+            margin-bottom: 8px;
+        }
+
+        .destination-content p {
+            color: rgba(255,255,255,0.7);
+
+            font-size: 13px;
+
+            margin-bottom: 16px;
+        }
+
+        .destination-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+
+            color: white;
+
+            font-size: 10px;
+            font-weight: 700;
+
+            letter-spacing: 2px;
+
+            text-transform: uppercase;
+
+            border-bottom: 1px solid var(--gold);
+
+            padding-bottom: 5px;
+        }
+
+
+        /* =====================================================
+           VISA
+        ===================================================== */
+
+        .visa {
+            background: var(--navy);
+
+            color: white;
+        }
+
+        .visa-grid {
+            display: grid;
+
+            grid-template-columns: 0.9fr 1.1fr;
+
+            gap: 85px;
+
+            align-items: center;
+        }
+
+        .visa-image {
+            position: relative;
+        }
+
+        .visa-image img {
+            height: 570px;
+
+            object-fit: cover;
+        }
+
+        .visa-content .section-label {
+            color: var(--gold-light);
+        }
+
+        .visa-content .section-label::before {
+            background: var(--gold-light);
+        }
+
+        .visa-content h2 {
+            font-family: "Playfair Display", serif;
+
+            font-size: clamp(42px, 5vw, 62px);
+
+            font-weight: 500;
+
+            line-height: 1.12;
+
+            margin-bottom: 25px;
+        }
+
+        .visa-content > p {
+            color: rgba(255,255,255,0.62);
+
+            font-size: 15px;
+
+            max-width: 540px;
+
+            margin-bottom: 32px;
+        }
+
+        .visa-list {
+            list-style: none;
+
+            margin-bottom: 35px;
+        }
+
+        .visa-list li {
+            padding: 13px 0;
+
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+
+            color: rgba(255,255,255,0.78);
+
+            font-size: 13px;
+        }
+
+        .visa-list li::before {
+            content: "—";
+
+            color: var(--gold-light);
+
+            margin-right: 12px;
+        }
+
+
+        /* =====================================================
+           WHY ALASKA
+        ===================================================== */
+
+        .why {
+            background: #f2efe8;
+        }
+
+        .why-grid {
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 50px;
+        }
+
+        .why-card {
+            border-top: 1px solid var(--gold);
+
+            padding-top: 25px;
+        }
+
+        .why-number {
+            color: var(--gold);
+
+            font-family: "Playfair Display", serif;
+
+            font-size: 20px;
+
+            margin-bottom: 25px;
+        }
+
+        .why-card h3 {
+            font-family: "Playfair Display", serif;
+
+            font-size: 25px;
+
+            font-weight: 500;
+
+            color: var(--navy);
+
+            margin-bottom: 13px;
+        }
+
+        .why-card p {
+            color: var(--muted);
+
+            font-size: 14px;
+        }
+
+
+        /* =====================================================
+           QUOTE
+        ===================================================== */
+
+        .quote-section {
+            background:
+                linear-gradient(
+                    rgba(9,24,37,0.82),
+                    rgba(9,24,37,0.82)
+                ),
+                url("https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=2200&q=90");
+
+            background-size: cover;
+            background-position: center;
+
+            color: white;
+
+            text-align: center;
+        }
+
+        .quote {
+            max-width: 850px;
+
+            margin: auto;
+        }
+
+        .quote-mark {
+            color: var(--gold-light);
+
+            font-family: Georgia, serif;
+
+            font-size: 80px;
+
+            line-height: 0.6;
+
+            margin-bottom: 20px;
+        }
+
+        .quote p {
+            font-family: "Playfair Display", serif;
+
+            font-size: clamp(30px, 4vw, 48px);
+
+            line-height: 1.35;
+
+            font-weight: 500;
+
+            margin-bottom: 28px;
+        }
+
+        .quote span {
+            color: var(--gold-light);
+
+            font-size: 10px;
+
+            font-weight: 700;
+
+            letter-spacing: 3px;
+
+            text-transform: uppercase;
+        }
+
+
+        /* =====================================================
+           CONTACT
+        ===================================================== */
+
+        .contact {
+            background: var(--ivory);
+        }
+
+        .contact-grid {
+            display: grid;
+
+            grid-template-columns: 0.9fr 1.1fr;
+
+            gap: 90px;
+
+            align-items: start;
+        }
+
+        .contact-info h2 {
+            font-family: "Playfair Display", serif;
+
+            font-size: clamp(40px, 5vw, 60px);
+
+            line-height: 1.15;
+
+            font-weight: 500;
+
+            margin-bottom: 20px;
+        }
+
+        .contact-info > p {
+            color: var(--muted);
+
+            font-size: 14px;
+
+            max-width: 480px;
+
+            margin-bottom: 35px;
+        }
+
+        .contact-details {
+            border-top: 1px solid var(--border);
+        }
+
+        .contact-detail {
+            padding: 18px 0;
+
+            border-bottom: 1px solid var(--border);
+        }
+
+        .contact-detail strong {
+            display: block;
+
+            color: var(--navy);
+
+            font-family: "Playfair Display", serif;
+
+            font-size: 18px;
+
+            font-weight: 500;
+
+            margin-bottom: 5px;
+        }
+
+        .contact-detail span {
+            color: var(--muted);
+
+            font-size: 13px;
+        }
+
+        .contact-form {
+            padding: 40px;
+
+            background: #f4f1ea;
+
+            border: 1px solid var(--border);
+        }
+
+        .form-title {
+            font-family: "Playfair Display", serif;
+
+            font-size: 28px;
+
+            color: var(--navy);
+
+            margin-bottom: 25px;
+        }
+
+        .form-row {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 18px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+
+            color: var(--navy);
+
+            font-size: 10px;
+            font-weight: 700;
+
+            letter-spacing: 1.5px;
+
+            text-transform: uppercase;
+
+            margin-bottom: 7px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+
+            border: 1px solid rgba(16,35,51,0.15);
+
+            background: var(--ivory);
+
+            padding: 14px;
+
+            outline: none;
+
+            color: var(--navy);
+
+            font-size: 13px;
+
+            transition: 0.3s;
+        }
+
+        .form-group textarea {
+            height: 120px;
+
+            resize: vertical;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--gold);
+        }
+
+        .form-button {
+            width: 100%;
+
+            border: none;
+
+            cursor: pointer;
+
+            margin-top: 5px;
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        footer {
+            background: #0b1b28;
+
+            color: white;
+
+            padding: 75px 0 25px;
+        }
+
+        .footer-grid {
+            display: grid;
+
+            grid-template-columns: 1.5fr 1fr 1fr;
+
+            gap: 70px;
+
+            padding-bottom: 55px;
+        }
+
+        .footer-logo {
+            background: white;
+
+            display: inline-block;
+
+            padding: 9px;
+
+            margin-bottom: 20px;
+        }
+
+        .footer-logo img {
+            width: 145px;
+        }
+
+        .footer-about {
+            max-width: 390px;
+
+            color: rgba(255,255,255,0.52);
+
+            font-size: 13px;
+        }
+
+        .footer-column h3 {
+            font-family: "Playfair Display", serif;
+
+            font-size: 21px;
+
+            font-weight: 500;
+
+            margin-bottom: 20px;
+        }
+
+        .footer-column a {
+            display: block;
+
+            color: rgba(255,255,255,0.55);
+
+            font-size: 13px;
+
+            margin-bottom: 9px;
+
+            transition: 0.25s;
+        }
+
+        .footer-column a:hover {
+            color: var(--gold-light);
+        }
+
+        .footer-bottom {
+            padding-top: 22px;
+
+            border-top: 1px solid rgba(255,255,255,0.09);
+
+            display: flex;
+            justify-content: space-between;
+
+            gap: 20px;
+
+            color: rgba(255,255,255,0.35);
+
+            font-size: 11px;
+        }
+
+
+        /* =====================================================
+           WHATSAPP
+        ===================================================== */
+
+        .whatsapp {
+            position: fixed;
+
+            right: 25px;
+            bottom: 25px;
+
+            width: 58px;
+            height: 58px;
+
+            display: grid;
+            place-items: center;
+
+            background: #25D366;
+
+            color: white;
+
+            border-radius: 50%;
+
+            font-size: 23px;
+
+            z-index: 999;
+
+            box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+
+            transition: 0.3s;
+        }
+
+        .whatsapp:hover {
+            transform: translateY(-4px) scale(1.05);
+        }
+
+
+        /* =====================================================
+           MOBILE
+        ===================================================== */
+
+        @media (max-width: 1050px) {
+
+            .nav-menu {
+                gap: 20px;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .destination-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .destination-card.large {
+                grid-column: span 2;
+            }
+
+            .story-grid,
+            .visa-grid,
+            .contact-grid {
+                gap: 50px;
+            }
+
+        }
+
+
+        @media (max-width: 800px) {
+
+            .nav {
+                height: 75px;
+            }
+
+            .logo img {
+                width: 130px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-menu {
+                position: absolute;
+
+                top: 75px;
+                left: 0;
+
+                width: 100%;
+
+                background: var(--ivory);
+
+                display: none;
+
+                flex-direction: column;
+
+                align-items: stretch;
+
+                gap: 0;
+
+                padding: 10px 0;
+
+                box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .nav-menu li {
+                width: 100%;
+
+                text-align: center;
+            }
+
+            .nav-menu a {
+                display: block;
+
+                padding: 14px;
+            }
+
+            .nav-cta {
+                margin: 8px 20px;
+            }
+
+            .hero {
+                min-height: 760px;
+
+                background-position: 62% center;
+            }
+
+            .hero-content {
+                padding-top: 80px;
+            }
+
+            .hero h1 {
+                font-size: 54px;
+            }
+
+            .hero-description {
+                font-size: 15px;
+            }
+
+            .hero-bottom {
+                display: none;
+            }
+
+            .intro-strip-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .intro-item {
+                padding: 12px 18px;
+            }
+
+            .section {
+                padding: 80px 0;
+            }
+
+            .story-grid,
+            .visa-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .story-image img {
+                height: 450px;
+            }
+
+            .visa-image img {
+                height: 450px;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .destination-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .destination-card.large {
+                grid-column: span 1;
+            }
+
+            .destination-card {
+                min-height: 400px;
+            }
+
+            .why-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+        }
+
+
+        @media (max-width: 550px) {
+
+            .container {
+                width: 88%;
+            }
+
+            .hero h1 {
+                font-size: 47px;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .primary-button,
+            .outline-button {
+                width: 100%;
+            }
+
+            .intro-strip-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-card {
+                min-height: 270px;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .contact-form {
+                padding: 25px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+            }
+
+            .whatsapp {
+                right: 18px;
+                bottom: 18px;
+            }
+
+        }
+
+    
+/* Thailand page additions */
+.package-hero {
+    position:relative; min-height:88vh; display:flex; align-items:center;
+    background-image:linear-gradient(90deg,rgba(8,22,34,.84) 0%,rgba(8,22,34,.52) 48%,rgba(8,22,34,.12) 100%),
+    url("https://images.unsplash.com/photo-1504214208698-ea1916a21980?auto=format&fit=crop&w=2400&q=95");
+    background-size:cover; background-position:center; color:white;
+}
+.package-hero .hero-content{padding-top:90px;max-width:760px}
+.package-hero h1{font-family:"Playfair Display",serif;font-size:clamp(52px,7vw,94px);line-height:1.02;font-weight:600;margin-bottom:24px}
+.package-hero h1 em{color:var(--gold-light);font-style:normal}
+.package-hero .hero-description{max-width:620px;color:rgba(255,255,255,.82);font-size:17px;font-weight:300;margin-bottom:34px}
+.package-meta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 0}
+.package-meta span{padding:9px 14px;border:1px solid rgba(255,255,255,.28);font-size:11px;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,.85)}
+.package-section{padding:110px 0;background:var(--ivory)}
+.package-section.alt{background:#f2efe8}
+.package-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.place-card{background:white;border:1px solid var(--border);overflow:hidden;transition:.3s}
+.place-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(16,35,51,.1)}
+.place-card img{height:270px;object-fit:cover}
+.place-card-content{padding:25px}
+.place-card-content .section-label{margin-bottom:8px}
+.place-card h3{font-family:"Playfair Display",serif;font-size:28px;font-weight:500;color:var(--navy);margin-bottom:10px}
+.place-card p{color:var(--muted);font-size:13px}
+.itinerary{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border)}
+.day{background:var(--ivory);padding:28px 30px;display:grid;grid-template-columns:70px 1fr;gap:20px}
+.day-number{font-family:"Playfair Display",serif;color:var(--gold);font-size:24px}
+.day h3{font-family:"Playfair Display",serif;color:var(--navy);font-size:22px;font-weight:500;margin-bottom:7px}
+.day p{font-size:13px;color:var(--muted)}
+.package-cta{background:var(--navy);color:white;text-align:center;padding:100px 0}
+.package-cta h2{font-family:"Playfair Display",serif;font-size:clamp(40px,5vw,62px);font-weight:500;margin-bottom:18px}
+.package-cta p{max-width:650px;margin:0 auto 30px;color:rgba(255,255,255,.65);font-size:15px}
+@media(max-width:800px){.package-grid,.itinerary{grid-template-columns:1fr}.package-hero{min-height:760px;background-position:60% center}.package-hero h1{font-size:54px}.day{grid-template-columns:55px 1fr}}
+@media(max-width:550px){.package-hero h1{font-size:47px}.package-hero .hero-actions{flex-direction:column;align-items:stretch}.package-hero .primary-button,.package-hero .outline-button{width:100%}}
+</style>
+</head>
+<body>
+<header class="header">
+ <div class="container nav">
+  <a href="index.html" class="logo"><img src="alaska-logo.jpeg" alt="ALASKA Travels & Consultancy"></a>
+  <button class="menu-toggle" onclick="toggleMenu()" aria-label="Open navigation">☰</button>
+  <ul class="nav-menu" id="navMenu">
+   <li><a href="index.html">Home</a></li>
+   <li><a href="#package">Package</a></li>
+   <li><a href="#places">Places</a></li>
+   <li><a href="#itinerary">Itinerary</a></li>
+   <li><a href="#contact">Contact</a></li>
+   <li><a class="nav-cta" href="https://wa.me/919XXXXXXXXX?text=Hello%20ALASKA%20Travels%20%26%20Consultancy%2C%20I%27d%20like%20to%20plan%20a%20Thailand%20trip." target="_blank">Plan My Trip</a></li>
+  </ul>
+ </div>
+</header>
+
+<section class="package-hero" id="home">
+ <div class="container">
+  <div class="hero-content">
+   <div class="hero-eyebrow">ALASKA Travels & Consultancy</div>
+   <h1>Discover<br><em>Thailand.</em></h1>
+   <p class="hero-description">Golden temples, tropical islands, vibrant streets and unforgettable experiences. Let us arrange a Thailand holiday that feels effortless from start to finish.</p>
+   <div class="hero-actions">
+    <a href="#itinerary" class="primary-button">Explore Package</a>
+    <a href="https://wa.me/919XXXXXXXXX?text=Hello%20ALASKA%20Travels%20%26%20Consultancy%2C%20I%27m%20interested%20in%20the%20Thailand%20travel%20package." target="_blank" class="outline-button">Enquire Now</a>
+   </div>
+   <div class="package-meta"><span>Bangkok</span><span>Phuket</span><span>Krabi</span><span>Pattaya</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="intro-strip"><div class="container intro-strip-grid">
+ <div class="intro-item"><div class="intro-item-number">01</div><span>Custom itineraries</span></div>
+ <div class="intro-item"><div class="intro-item-number">02</div><span>Flight assistance</span></div>
+ <div class="intro-item"><div class="intro-item-number">03</div><span>Hotel booking</span></div>
+ <div class="intro-item"><div class="intro-item-number">04</div><span>Visa guidance</span></div>
+</div></section>
+
+<section class="package-section" id="package">
+ <div class="container">
+  <div class="section-header center">
+   <div class="section-label">The Thailand experience</div>
+   <h2>A holiday with many sides.</h2>
+   <p>Combine energetic city life, cultural landmarks, beautiful beaches and island adventures in one memorable journey.</p>
+  </div>
+  <div class="story-grid">
+   <div class="story-image"><img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1600&q=95" alt="Thailand temple and tropical landscape"></div>
+   <div class="story-content">
+    <div class="section-label">Why Thailand</div>
+    <h2>From city lights to island skies.</h2>
+    <p>Thailand brings together rich culture, dramatic landscapes, lively markets, relaxing beaches and memorable food experiences.</p>
+    <p>Whether you are planning a couple's escape, family holiday, friends' trip or a first international adventure, we can shape the itinerary around your preferred pace.</p>
+    <div class="story-signature"><strong>Thailand, your way</strong><span>Planned by ALASKA Travels & Consultancy</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="package-section alt" id="places">
+ <div class="container">
+  <div class="section-header">
+   <div class="section-label">Places to explore</div>
+   <h2>Four unforgettable stops.</h2>
+   <p>Build your trip around the places and experiences that interest you most.</p>
+  </div>
+  <div class="package-grid">
+   <article class="place-card"><img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=1200&q=90" alt="Bangkok Thailand"><div class="place-card-content"><div class="section-label">01 · City</div><h3>Bangkok</h3><p>Discover temples, modern city life, markets, shopping and vibrant neighbourhoods.</p></div></article>
+   <article class="place-card"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=90" alt="Phuket Thailand"><div class="place-card-content"><div class="section-label">02 · Island</div><h3>Phuket</h3><p>Enjoy tropical beaches, island excursions, sunsets and relaxed coastal experiences.</p></div></article>
+   <article class="place-card"><img src="https://images.unsplash.com/photo-1534008897995-27a23e859048?auto=format&fit=crop&w=1200&q=90" alt="Krabi Thailand"><div class="place-card-content"><div class="section-label">03 · Coast</div><h3>Krabi</h3><p>Explore limestone cliffs, clear waters, island scenery and peaceful beach escapes.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="package-section" id="itinerary">
+ <div class="container">
+  <div class="section-header center"><div class="section-label">Sample itinerary</div><h2>Thailand in 7 days.</h2><p>A flexible sample plan. Ask us to customise the number of nights, hotels and activities for your trip.</p></div>
+  <div class="itinerary">
+   <div class="day"><div class="day-number">01</div><div><h3>Arrive in Bangkok</h3><p>Airport transfer, hotel check-in and time to settle into the city.</p></div></div>
+   <div class="day"><div class="day-number">02</div><div><h3>Bangkok highlights</h3><p>Explore cultural landmarks, local markets and the city's distinctive energy.</p></div></div>
+   <div class="day"><div class="day-number">03</div><div><h3>Bangkok → Phuket</h3><p>Travel to Phuket and enjoy a relaxed evening by the coast.</p></div></div>
+   <div class="day"><div class="day-number">04</div><div><h3>Phuket island day</h3><p>Choose an island excursion or spend the day enjoying the beach and resort.</p></div></div>
+   <div class="day"><div class="day-number">05</div><div><h3>Phuket → Krabi</h3><p>Continue to Krabi and take in its dramatic coastal scenery.</p></div></div>
+   <div class="day"><div class="day-number">06</div><div><h3>Krabi experience</h3><p>Enjoy an island, beach or sightseeing experience based on your interests.</p></div></div>
+   <div class="day"><div class="day-number">07</div><div><h3>Departure</h3><p>Check out, transfer to the airport and return home with memories to keep.</p></div></div>
+   <div class="day"><div class="day-number">+</div><div><h3>Make it yours</h3><p>Add Pattaya, Chiang Mai, extra beach nights, activities or shopping days.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="visa"><div class="section"><div class="container visa-grid">
+ <div class="visa-image"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1600&q=95" alt="Travel documents and visa assistance"></div>
+ <div class="visa-content"><div class="section-label">Travel assistance</div><h2>Your Thailand trip.<br>Our guidance.</h2><p>From flights and stays to travel documentation, we help bring the important pieces of your holiday together.</p><ul class="visa-list"><li>Thailand travel package planning</li><li>Flight ticket assistance</li><li>Hotel and resort booking</li><li>Visa and document guidance</li><li>Airport transfer and activity planning</li></ul><a href="https://wa.me/919XXXXXXXXX?text=Hello%20ALASKA%20Travels%20%26%20Consultancy%2C%20I%27d%20like%20help%20planning%20a%20Thailand%20trip." target="_blank" class="primary-button">Plan My Thailand Trip</a></div>
+</div></div></section>
+
+<section class="package-cta" id="contact"><div class="container"><h2>Ready to discover Thailand?</h2><p>Tell us your preferred dates, number of travellers and the kind of experience you want. We'll help you shape the journey.</p><a href="https://wa.me/919XXXXXXXXX?text=Hello%20ALASKA%20Travels%20%26%20Consultancy%2C%20I%27d%20like%20to%20plan%20a%20Thailand%20trip." target="_blank" class="primary-button">Enquire on WhatsApp</a></div></section>
+
+<footer><div class="container"><div class="footer-grid">
+ <div><div class="footer-logo"><img src="alaska-logo.jpeg" alt="ALASKA Travels & Consultancy"></div><p class="footer-about">Premium travel experiences, visa assistance and flight booking — helping you travel with confidence.</p></div>
+ <div class="footer-column"><h3>Explore</h3><a href="index.html">Home</a><a href="#package">Package</a><a href="#places">Places</a><a href="#itinerary">Itinerary</a><a href="#contact">Contact</a></div>
+ <div class="footer-column"><h3>Destinations</h3><a href="dubai.html">Dubai</a><a href="maldives.html">Maldives</a><a href="singapore.html">Singapore</a><a href="thailand.html">Thailand</a><a href="europe.html">Europe</a><a href="bali.html">Bali</a></div>
+ </div><div class="footer-bottom"><span>© 2026 ALASKA Travels & Consultancy. All rights reserved.</span><span>Thailand Travel Package</span></div></div></footer>
+
+<a class="whatsapp" href="https://wa.me/919XXXXXXXXX?text=Hello%20ALASKA%20Travels%20%26%20Consultancy%2C%20I%27m%20interested%20in%20the%20Thailand%20package." target="_blank" aria-label="WhatsApp">⌕</a>
+<script>
+function toggleMenu(){document.getElementById('navMenu').classList.toggle('active')}
+document.querySelectorAll('.nav-menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navMenu').classList.remove('active')));
+window.addEventListener('scroll',()=>{const h=document.querySelector('.header');h.style.boxShadow=window.scrollY>50?'0 8px 30px rgba(0,0,0,.06)':'none'});
+</script>
+</body>
+</html>

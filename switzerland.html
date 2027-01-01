@@ -1,0 +1,2804 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ALASKA Travels & Consultancy | Travel Beyond Ordinary</title>
+
+    <meta
+        name="description"
+        content="ALASKA Travels & Consultancy — premium travel experiences, visa assistance, flight bookings and unforgettable journeys."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <style>
+
+        /* =====================================================
+           RESET
+        ===================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "DM Sans", sans-serif;
+            background: #f8f6f1;
+            color: #152332;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        img {
+            width: 100%;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button,
+        input,
+        textarea,
+        select {
+            font-family: inherit;
+        }
+
+        .container {
+            width: min(1240px, 90%);
+            margin: auto;
+        }
+
+
+        /* =====================================================
+           VARIABLES
+        ===================================================== */
+
+        :root {
+            --navy: #102333;
+            --navy-light: #1a3448;
+            --gold: #b79254;
+            --gold-light: #d7bd8a;
+            --cream: #f8f6f1;
+            --ivory: #fffdf8;
+            --text: #152332;
+            --muted: #77766f;
+            --border: rgba(16, 35, 51, 0.12);
+        }
+
+
+        /* =====================================================
+           HEADER
+        ===================================================== */
+
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+
+            background: rgba(255, 253, 248, 0.93);
+            backdrop-filter: blur(18px);
+
+            border-bottom: 1px solid rgba(16, 35, 51, 0.08);
+
+            transition: 0.4s ease;
+        }
+
+        .nav {
+            height: 88px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            width: 155px;
+            height: auto;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 38px;
+
+            list-style: none;
+        }
+
+        .nav-menu a {
+            position: relative;
+
+            font-size: 13px;
+            font-weight: 600;
+
+            color: var(--navy);
+
+            letter-spacing: 0.5px;
+        }
+
+        .nav-menu a::after {
+            content: "";
+
+            position: absolute;
+
+            left: 0;
+            bottom: -7px;
+
+            width: 0;
+            height: 1px;
+
+            background: var(--gold);
+
+            transition: 0.3s ease;
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            padding: 12px 22px;
+
+            background: var(--navy);
+            color: white !important;
+
+            border-radius: 2px;
+
+            letter-spacing: 1px !important;
+        }
+
+        .nav-cta::after {
+            display: none;
+        }
+
+        .nav-cta:hover {
+            background: var(--gold);
+        }
+
+        .menu-toggle {
+            display: none;
+
+            border: none;
+            background: none;
+
+            font-size: 28px;
+            color: var(--navy);
+
+            cursor: pointer;
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .hero {
+            position: relative;
+
+            min-height: 100vh;
+
+            display: flex;
+            align-items: center;
+
+            background-image:
+                linear-gradient(
+                    90deg,
+                    rgba(8, 22, 34, 0.82) 0%,
+                    rgba(8, 22, 34, 0.56) 45%,
+                    rgba(8, 22, 34, 0.18) 100%
+                ),
+                url("https://i.pinimg.com/1200x/37/f5/7c/37f57c20992971b589fef2f0f095246f.jpg");
+
+            background-size: cover;
+            background-position: center;
+
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 760px;
+
+            padding-top: 70px;
+        }
+
+        .hero-eyebrow {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+
+            margin-bottom: 26px;
+
+            color: var(--gold-light);
+
+            font-size: 12px;
+            font-weight: 700;
+
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .hero-eyebrow::before {
+            content: "";
+
+            width: 45px;
+            height: 1px;
+
+            background: var(--gold-light);
+        }
+
+        .hero h1 {
+            font-family: "Playfair Display", serif;
+
+            font-size: clamp(52px, 7vw, 94px);
+
+            line-height: 1.02;
+
+            font-weight: 600;
+
+            margin-bottom: 28px;
+        }
+
+        .hero h1 em {
+            color: var(--gold-light);
+            font-style: normal;
+        }
+
+        .hero-description {
+            max-width: 590px;
+
+            color: rgba(255,255,255,0.82);
+
+            font-size: 17px;
+            font-weight: 300;
+
+            margin-bottom: 38px;
+        }
+
+        .hero-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+
+            flex-wrap: wrap;
+        }
+
+        .primary-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            padding: 15px 28px;
+
+            background: var(--gold);
+            color: white;
+
+            font-size: 12px;
+            font-weight: 700;
+
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+
+            border: 1px solid var(--gold);
+
+            transition: 0.3s ease;
+        }
+
+        .primary-button:hover {
+            background: #9f793e;
+            transform: translateY(-2px);
+        }
+
+        .outline-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            padding: 15px 28px;
+
+            color: white;
+
+            border: 1px solid rgba(255,255,255,0.55);
+
+            font-size: 12px;
+            font-weight: 700;
+
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+
+            transition: 0.3s ease;
+        }
+
+        .outline-button:hover {
+            background: white;
+            color: var(--navy);
+        }
+
+        .hero-bottom {
+            position: absolute;
+
+            bottom: 35px;
+            left: 0;
+
+            width: 100%;
+        }
+
+        .hero-bottom-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .scroll-text {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            font-size: 10px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+
+            color: rgba(255,255,255,0.65);
+        }
+
+        .scroll-line {
+            width: 45px;
+            height: 1px;
+
+            background: rgba(255,255,255,0.5);
+        }
+
+        .hero-contact {
+            font-size: 12px;
+            color: rgba(255,255,255,0.75);
+        }
+
+
+        /* =====================================================
+           INTRO STRIP
+        ===================================================== */
+
+        .intro-strip {
+            background: var(--navy);
+            color: white;
+
+            padding: 24px 0;
+        }
+
+        .intro-strip-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+
+            border-left: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .intro-item {
+            padding: 5px 28px;
+
+            border-right: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .intro-item-number {
+            color: var(--gold-light);
+
+            font-family: "Playfair Display", serif;
+
+            font-size: 25px;
+        }
+
+        .intro-item span {
+            display: block;
+
+            color: rgba(255,255,255,0.62);
+
+            font-size: 11px;
+
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+
+        /* =====================================================
+           GENERAL SECTIONS
+        ===================================================== */
+
+        .section {
+            padding: 120px 0;
+        }
+
+        .section-header {
+            max-width: 720px;
+
+            margin-bottom: 65px;
+        }
+
+        .section-header.center {
+            margin-left: auto;
+            margin-right: auto;
+
+            text-align: center;
+        }
+
+        .section-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+
+            color: var(--gold);
+
+            font-size: 11px;
+            font-weight: 700;
+
+            letter-spacing: 3px;
+            text-transform: uppercase;
+
+            margin-bottom: 17px;
+        }
+
+        .section-label::before {
+            content: "";
+
+            width: 32px;
+            height: 1px;
+
+            background: var(--gold);
+        }
+
+        .section-header.center .section-label::before {
+            display: none;
+        }
+
+        .section-header h2 {
+            font-family: "Playfair Display", serif;
+
+            font-size: clamp(38px, 5vw, 60px);
+
+            line-height: 1.15;
+
+            font-weight: 500;
+
+            color: var(--navy);
+
+            margin-bottom: 18px;
+        }
+
+        .section-header p {
+            color: var(--muted);
+
+            font-size: 15px;
+        }
+
+
+        /* =====================================================
+           STORY SECTION
+        ===================================================== */
+
+        .story {
+            background: var(--ivory);
+        }
+
+        .story-grid {
+            display: grid;
+
+            grid-template-columns: 1.05fr 0.95fr;
+
+            gap: 85px;
+
+            align-items: center;
+        }
+
+        .story-image {
+            position: relative;
+        }
+
+        .story-image img {
+            height: 620px;
+
+            object-fit: cover;
+        }
+
+        .story-image::after {
+            content: "";
+
+            position: absolute;
+
+            top: 24px;
+            left: 24px;
+
+            width: 100%;
+            height: 100%;
+
+            border: 1px solid var(--gold);
+
+            z-index: 0;
+        }
+
+        .story-image img {
+            position: relative;
+            z-index: 1;
+        }
+
+        .story-content {
+            padding-right: 20px;
+        }
+
+        .story-content h2 {
+            font-family: "Playfair Display", serif;
+
+            font-size: clamp(40px, 5vw, 58px);
+
+            line-height: 1.15;
+
+            font-weight: 500;
+
+            color: var(--navy);
+
+            margin-bottom: 25px;
+        }
+
+        .story-content p {
+            color: var(--muted);
+
+            font-size: 15px;
+
+            margin-bottom: 18px;
+        }
+
+        .story-signature {
+            margin-top: 30px;
+
+            padding-top: 24px;
+
+            border-top: 1px solid var(--border);
+        }
+
+        .story-signature strong {
+            display: block;
+
+            font-family: "Playfair Display", serif;
+
+            font-size: 20px;
+
+            color: var(--navy);
+        }
+
+        .story-signature span {
+            color: var(--gold);
+
+            font-size: 11px;
+
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+
+        /* =====================================================
+           SERVICES
+        ===================================================== */
+
+        .services {
+            background: #f2efe8;
+        }
+
+        .services-grid {
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            gap: 1px;
+
+            background: var(--border);
+
+            border: 1px solid var(--border);
+        }
+
+        .service-card {
+            position: relative;
+
+            background: var(--ivory);
+
+            padding: 40px 32px;
+
+            min-height: 300px;
+
+            display: flex;
+            flex-direction: column;
+
+            transition: 0.35s ease;
+        }
+
+        .service-card:hover {
+            background: var(--navy);
+            color: white;
+        }
+
+        .service-number {
+            color: var(--gold);
+
+            font-family: "Playfair Display", serif;
+
+            font-size: 14px;
+
+            margin-bottom: 32px;
+        }
+
+        .service-symbol {
+            width: 48px;
+            height: 48px;
+
+            display: grid;
+            place-items: center;
+
+            border: 1px solid var(--gold);
+
+            color: var(--gold);
+
+            font-size: 19px;
+
+            margin-bottom: 24px;
+
+            transition: 0.35s ease;
+        }
+
+        .service-card h3 {
+            font-family: "Playfair Display", serif;
+
+            font-size: 23px;
+
+            font-weight: 500;
+
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            color: var(--muted);
+
+            font-size: 13px;
+
+            line-height: 1.8;
+
+            transition: 0.35s ease;
+        }
+
+        .service-card:hover p {
+            color: rgba(255,255,255,0.65);
+        }
+
+        .service-link {
+            margin-top: auto;
+            padding-top: 25px;
+
+            color: var(--gold);
+
+            font-size: 10px;
+            font-weight: 700;
+
+            letter-spacing: 2px;
+
+            text-transform: uppercase;
+        }
+
+
+        /* =====================================================
+           LUXURY TRAVEL BROCHURE DESTINATIONS
+        ===================================================== */
+
+        .destinations {
+            background: #f6f2ea;
+        }
+
+        .destination-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 28px;
+        }
+
+        .destination-card {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            min-height: 570px;
+            overflow: hidden;
+            background: #fffdf8;
+            border: 1px solid rgba(16,35,51,.10);
+            box-shadow: 0 18px 50px rgba(16,35,51,.07);
+            transition: transform .45s ease, box-shadow .45s ease;
+        }
+
+        .destination-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 28px 65px rgba(16,35,51,.13);
+        }
+
+        .destination-card.large {
+            grid-column: span 2;
+            min-height: 500px;
+        }
+
+        .destination-image {
+            position: relative;
+            height: 360px;
+            overflow: hidden;
+        }
+
+        .destination-card:not(.large) .destination-image {
+            height: 320px;
+        }
+
+        .destination-image::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, rgba(10,25,38,.02), rgba(10,25,38,.20));
+            pointer-events: none;
+        }
+
+        .destination-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .9s cubic-bezier(.2,.7,.2,1);
+        }
+
+        .destination-card:hover .destination-image img {
+            transform: scale(1.055);
+        }
+
+        .destination-content {
+            position: relative;
+            flex: 1;
+            padding: 28px 32px 30px;
+            display: grid;
+            grid-template-columns: 1fr auto;
+            grid-template-rows: auto auto 1fr;
+            column-gap: 24px;
+            color: var(--navy);
+            background: #fffdf8;
+        }
+
+        .destination-country {
+            grid-column: 1 / -1;
+            color: var(--gold);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 7px;
+        }
+
+        .destination-content h3 {
+            grid-column: 1;
+            font-family: "Playfair Display", serif;
+            font-size: clamp(30px, 3vw, 43px);
+            line-height: 1.05;
+            font-weight: 500;
+            margin: 0 0 12px;
+            color: var(--navy);
+        }
+
+        .destination-content p {
+            grid-column: 1;
+            align-self: end;
+            max-width: 520px;
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 1.75;
+            margin: 0;
+        }
+
+        .destination-button {
+            grid-column: 2;
+            grid-row: 2 / 4;
+            align-self: end;
+            justify-self: end;
+            display: inline-flex;
+            align-items: center;
+            gap: 11px;
+            padding: 13px 17px;
+            color: white;
+            background: var(--navy);
+            border: 1px solid var(--navy);
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: 1.8px;
+            text-transform: uppercase;
+            transition: .3s ease;
+        }
+
+        .destination-button:hover {
+            background: var(--gold);
+            border-color: var(--gold);
+            transform: translateY(-2px);
+        }
+
+        .destination-card.large .destination-image {
+            height: 350px;
+        }
+
+        .destination-card.large .destination-content {
+            padding: 28px 38px 32px;
+        }
+
+        .destination-card.large .destination-content h3 {
+            font-size: clamp(38px, 4vw, 55px);
+        }
+
+        @media (max-width: 1050px) {
+            .destination-grid {
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 800px) {
+            .destination-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .destination-card.large {
+                grid-column: span 1;
+            }
+
+            .destination-card,
+            .destination-card.large {
+                min-height: 0;
+            }
+
+            .destination-image,
+            .destination-card:not(.large) .destination-image,
+            .destination-card.large .destination-image {
+                height: 330px;
+            }
+
+            .destination-content,
+            .destination-card.large .destination-content {
+                padding: 25px;
+            }
+        }
+
+        @media (max-width: 550px) {
+            .destination-image,
+            .destination-card:not(.large) .destination-image,
+            .destination-card.large .destination-image {
+                height: 260px;
+            }
+
+            .destination-content,
+            .destination-card.large .destination-content {
+                display: block;
+                padding: 22px;
+            }
+
+            .destination-content h3,
+            .destination-card.large .destination-content h3 {
+                font-size: 34px;
+            }
+
+            .destination-content p {
+                margin-bottom: 20px;
+            }
+
+            .destination-button {
+                display: inline-flex;
+            }
+        }
+
+
+        /* =====================================================
+           VISA
+        ===================================================== */
+
+        .visa {
+            background: var(--navy);
+
+            color: white;
+        }
+
+        .visa-grid {
+            display: grid;
+
+            grid-template-columns: 0.9fr 1.1fr;
+
+            gap: 85px;
+
+            align-items: center;
+        }
+
+        .visa-image {
+            position: relative;
+        }
+
+        .visa-image img {
+            height: 570px;
+
+            object-fit: cover;
+        }
+
+        .visa-content .section-label {
+            color: var(--gold-light);
+        }
+
+        .visa-content .section-label::before {
+            background: var(--gold-light);
+        }
+
+        .visa-content h2 {
+            font-family: "Playfair Display", serif;
+
+            font-size: clamp(42px, 5vw, 62px);
+
+            font-weight: 500;
+
+            line-height: 1.12;
+
+            margin-bottom: 25px;
+        }
+
+        .visa-content > p {
+            color: rgba(255,255,255,0.62);
+
+            font-size: 15px;
+
+            max-width: 540px;
+
+            margin-bottom: 32px;
+        }
+
+        .visa-list {
+            list-style: none;
+
+            margin-bottom: 35px;
+        }
+
+        .visa-list li {
+            padding: 13px 0;
+
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+
+            color: rgba(255,255,255,0.78);
+
+            font-size: 13px;
+        }
+
+        .visa-list li::before {
+            content: "—";
+
+            color: var(--gold-light);
+
+            margin-right: 12px;
+        }
+
+
+        /* =====================================================
+           WHY ALASKA
+        ===================================================== */
+
+        .why {
+            background: #f2efe8;
+        }
+
+        .why-grid {
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 50px;
+        }
+
+        .why-card {
+            border-top: 1px solid var(--gold);
+
+            padding-top: 25px;
+        }
+
+        .why-number {
+            color: var(--gold);
+
+            font-family: "Playfair Display", serif;
+
+            font-size: 20px;
+
+            margin-bottom: 25px;
+        }
+
+        .why-card h3 {
+            font-family: "Playfair Display", serif;
+
+            font-size: 25px;
+
+            font-weight: 500;
+
+            color: var(--navy);
+
+            margin-bottom: 13px;
+        }
+
+        .why-card p {
+            color: var(--muted);
+
+            font-size: 14px;
+        }
+
+
+        /* =====================================================
+           QUOTE
+        ===================================================== */
+
+        .quote-section {
+            background:
+                linear-gradient(
+                    rgba(9,24,37,0.82),
+                    rgba(9,24,37,0.82)
+                ),
+                url("https://i.pinimg.com/1200x/29/ad/b3/29adb3d01648148b2c4b2326db4e7ab8.jpg");
+
+            background-size: cover;
+            background-position: center;
+
+            color: white;
+
+            text-align: center;
+        }
+
+        .quote {
+            max-width: 850px;
+
+            margin: auto;
+        }
+
+        .quote-mark {
+            color: var(--gold-light);
+
+            font-family: Georgia, serif;
+
+            font-size: 80px;
+
+            line-height: 0.6;
+
+            margin-bottom: 20px;
+        }
+
+        .quote p {
+            font-family: "Playfair Display", serif;
+
+            font-size: clamp(30px, 4vw, 48px);
+
+            line-height: 1.35;
+
+            font-weight: 500;
+
+            margin-bottom: 28px;
+        }
+
+        .quote span {
+            color: var(--gold-light);
+
+            font-size: 10px;
+
+            font-weight: 700;
+
+            letter-spacing: 3px;
+
+            text-transform: uppercase;
+        }
+
+
+        /* =====================================================
+           CONTACT
+        ===================================================== */
+
+        .contact {
+            background: var(--ivory);
+        }
+
+        .contact-grid {
+            display: grid;
+
+            grid-template-columns: 0.9fr 1.1fr;
+
+            gap: 90px;
+
+            align-items: start;
+        }
+
+        .contact-info h2 {
+            font-family: "Playfair Display", serif;
+
+            font-size: clamp(40px, 5vw, 60px);
+
+            line-height: 1.15;
+
+            font-weight: 500;
+
+            margin-bottom: 20px;
+        }
+
+        .contact-info > p {
+            color: var(--muted);
+
+            font-size: 14px;
+
+            max-width: 480px;
+
+            margin-bottom: 35px;
+        }
+
+        .contact-details {
+            border-top: 1px solid var(--border);
+        }
+
+        .contact-detail {
+            padding: 18px 0;
+
+            border-bottom: 1px solid var(--border);
+        }
+
+        .contact-detail strong {
+            display: block;
+
+            color: var(--navy);
+
+            font-family: "Playfair Display", serif;
+
+            font-size: 18px;
+
+            font-weight: 500;
+
+            margin-bottom: 5px;
+        }
+
+        .contact-detail span {
+            color: var(--muted);
+
+            font-size: 13px;
+        }
+
+        .contact-form {
+            padding: 40px;
+
+            background: #f4f1ea;
+
+            border: 1px solid var(--border);
+        }
+
+        .form-title {
+            font-family: "Playfair Display", serif;
+
+            font-size: 28px;
+
+            color: var(--navy);
+
+            margin-bottom: 25px;
+        }
+
+        .form-row {
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 18px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+
+            color: var(--navy);
+
+            font-size: 10px;
+            font-weight: 700;
+
+            letter-spacing: 1.5px;
+
+            text-transform: uppercase;
+
+            margin-bottom: 7px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+
+            border: 1px solid rgba(16,35,51,0.15);
+
+            background: var(--ivory);
+
+            padding: 14px;
+
+            outline: none;
+
+            color: var(--navy);
+
+            font-size: 13px;
+
+            transition: 0.3s;
+        }
+
+        .form-group textarea {
+            height: 120px;
+
+            resize: vertical;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--gold);
+        }
+
+        .form-button {
+            width: 100%;
+
+            border: none;
+
+            cursor: pointer;
+
+            margin-top: 5px;
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        footer {
+            background: #0b1b28;
+
+            color: white;
+
+            padding: 75px 0 25px;
+        }
+
+        .footer-grid {
+            display: grid;
+
+            grid-template-columns: 1.5fr 1fr 1fr;
+
+            gap: 70px;
+
+            padding-bottom: 55px;
+        }
+
+        .footer-logo {
+            background: white;
+
+            display: inline-block;
+
+            padding: 9px;
+
+            margin-bottom: 20px;
+        }
+
+        .footer-logo img {
+            width: 145px;
+        }
+
+        .footer-about {
+            max-width: 390px;
+
+            color: rgba(255,255,255,0.52);
+
+            font-size: 13px;
+        }
+
+        .footer-column h3 {
+            font-family: "Playfair Display", serif;
+
+            font-size: 21px;
+
+            font-weight: 500;
+
+            margin-bottom: 20px;
+        }
+
+        .footer-column a {
+            display: block;
+
+            color: rgba(255,255,255,0.55);
+
+            font-size: 13px;
+
+            margin-bottom: 9px;
+
+            transition: 0.25s;
+        }
+
+        .footer-column a:hover {
+            color: var(--gold-light);
+        }
+
+        .footer-bottom {
+            padding-top: 22px;
+
+            border-top: 1px solid rgba(255,255,255,0.09);
+
+            display: flex;
+            justify-content: space-between;
+
+            gap: 20px;
+
+            color: rgba(255,255,255,0.35);
+
+            font-size: 11px;
+        }
+
+
+        /* =====================================================
+           WHATSAPP
+        ===================================================== */
+
+        .whatsapp {
+            position: fixed;
+
+            right: 25px;
+            bottom: 25px;
+
+            width: 58px;
+            height: 58px;
+
+            display: grid;
+            place-items: center;
+
+            background: #25D366;
+
+            color: white;
+
+            border-radius: 50%;
+
+            font-size: 23px;
+
+            z-index: 999;
+
+            box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+
+            transition: 0.3s;
+        }
+
+        .whatsapp:hover {
+            transform: translateY(-4px) scale(1.05);
+        }
+
+
+        /* =====================================================
+           MOBILE
+        ===================================================== */
+
+        @media (max-width: 1050px) {
+
+            .nav-menu {
+                gap: 20px;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .destination-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .destination-card.large {
+                grid-column: span 1;
+            }
+
+            .story-grid,
+            .visa-grid,
+            .contact-grid {
+                gap: 50px;
+            }
+
+        }
+
+
+        @media (max-width: 800px) {
+
+            .nav {
+                height: 75px;
+            }
+
+            .logo img {
+                width: 130px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-menu {
+                position: absolute;
+
+                top: 75px;
+                left: 0;
+
+                width: 100%;
+
+                background: var(--ivory);
+
+                display: none;
+
+                flex-direction: column;
+
+                align-items: stretch;
+
+                gap: 0;
+
+                padding: 10px 0;
+
+                box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .nav-menu li {
+                width: 100%;
+
+                text-align: center;
+            }
+
+            .nav-menu a {
+                display: block;
+
+                padding: 14px;
+            }
+
+            .nav-cta {
+                margin: 8px 20px;
+            }
+
+            .hero {
+                min-height: 760px;
+
+                background-position: 62% center;
+            }
+
+            .hero-content {
+                padding-top: 80px;
+            }
+
+            .hero h1 {
+                font-size: 54px;
+            }
+
+            .hero-description {
+                font-size: 15px;
+            }
+
+            .hero-bottom {
+                display: none;
+            }
+
+            .intro-strip-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .intro-item {
+                padding: 12px 18px;
+            }
+
+            .section {
+                padding: 80px 0;
+            }
+
+            .story-grid,
+            .visa-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .story-image img {
+                height: 450px;
+            }
+
+            .visa-image img {
+                height: 450px;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .destination-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .destination-card.large {
+                grid-column: span 1;
+            }
+
+            .destination-card {
+                min-height: 400px;
+            }
+
+            .destination-card.switzerland-card {
+                grid-column: span 1;
+            }
+
+            .why-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+        }
+
+
+        @media (max-width: 550px) {
+
+            .container {
+                width: 88%;
+            }
+
+            .hero h1 {
+                font-size: 47px;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .primary-button,
+            .outline-button {
+                width: 100%;
+            }
+
+            .intro-strip-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .destination-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-card {
+                min-height: 270px;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .contact-form {
+                padding: 25px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+            }
+
+            .whatsapp {
+                right: 18px;
+                bottom: 18px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="header">
+
+    <div class="container nav">
+
+        <a href="index.html" class="logo">
+            <img
+                src="alaska-logo.jpeg"
+                alt="ALASKA Travels & Consultancy"
+            >
+        </a>
+
+
+        <button
+            class="menu-toggle"
+            onclick="toggleMenu()"
+            aria-label="Open navigation">
+            ☰
+        </button>
+
+
+        <ul class="nav-menu" id="navMenu">
+
+            <li>
+                <a href="#home">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="#services">
+                    Services
+                </a>
+            </li>
+
+            <li>
+                <a href="#destinations">
+                    Destinations
+                </a>
+            </li>
+
+            <li>
+                <a href="#about">
+                    About
+                </a>
+            </li>
+
+            <li>
+                <a href="#contact">
+                    Contact
+                </a>
+            </li>
+
+            <li>
+                <a
+                    class="nav-cta"
+                    href="https://wa.me/919XXXXXXXXX?text=Hello%20ALASKA%20Travels%20%26%20Consultancy%2C%20I%27d%20like%20to%20plan%20a%20trip."
+                    target="_blank">
+                    Plan My Trip
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+
+</header>
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="hero" id="home">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="hero-eyebrow">
+                ALASKA Travels & Consultancy
+            </div>
+
+
+            <h1>
+                Travel<br>
+                <em>beyond</em> ordinary.
+            </h1>
+
+
+            <p class="hero-description">
+                Thoughtfully planned journeys, seamless flight
+                bookings and trusted visa assistance — crafted
+                for travellers who expect more.
+            </p>
+
+
+            <div class="hero-actions">
+
+                <a
+                    href="#destinations"
+                    class="primary-button">
+                    Explore Journeys
+                </a>
+
+
+                <a
+                    href="https://wa.me/919XXXXXXXXX?text=Hello%20ALASKA%20Travels%20%26%20Consultancy%2C%20I%27d%20like%20to%20plan%20a%20trip."
+                    target="_blank"
+                    class="outline-button">
+                    Speak With Us
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-bottom">
+
+        <div class="container hero-bottom-inner">
+
+            <div class="scroll-text">
+
+                <span class="scroll-line"></span>
+
+                Scroll to explore
+
+            </div>
+
+
+            <div class="hero-contact">
+                +91 9XXXXXXXXX
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     INTRO STRIP
+===================================================== -->
+
+<section class="intro-strip">
+
+    <div class="container intro-strip-grid">
+
+        <div class="intro-item">
+
+            <div class="intro-item-number">
+                01
+            </div>
+
+            <span>
+                Personalised journeys
+            </span>
+
+        </div>
+
+
+        <div class="intro-item">
+
+            <div class="intro-item-number">
+                02
+            </div>
+
+            <span>
+                Visa assistance
+            </span>
+
+        </div>
+
+
+        <div class="intro-item">
+
+            <div class="intro-item-number">
+                03
+            </div>
+
+            <span>
+                Flight booking
+            </span>
+
+        </div>
+
+
+        <div class="intro-item">
+
+            <div class="intro-item-number">
+                04
+            </div>
+
+            <span>
+                Dedicated support
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     ABOUT / STORY
+===================================================== -->
+
+<section class="section story" id="about">
+
+    <div class="container story-grid">
+
+
+        <div class="story-image">
+
+            <img
+                src="https://i.pinimg.com/736x/f6/05/bd/f605bde6584c2dca7162b3b886f29062.jpg"
+                alt="People enjoying a beautiful journey"
+            >
+
+        </div>
+
+
+        <div class="story-content">
+
+            <div class="section-label">
+                Our philosophy
+            </div>
+
+
+            <h2>
+                Every journey deserves to be extraordinary.
+            </h2>
+
+
+            <p>
+                At ALASKA Travels & Consultancy, we believe
+                travel should feel effortless from the moment
+                you start planning.
+            </p>
+
+
+            <p>
+                Whether you're dreaming of a tropical escape,
+                planning an international holiday or simply
+                need help with flights and visas, we make
+                every step clear and comfortable.
+            </p>
+
+
+            <div class="story-signature">
+
+                <strong>
+                    ALASKA Travels & Consultancy
+                </strong>
+
+                <span>
+                    Your journey, our expertise
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SERVICES
+===================================================== -->
+
+<section class="section services" id="services">
+
+    <div class="container">
+
+
+        <div class="section-header center">
+
+            <div class="section-label">
+                What we do
+            </div>
+
+            <h2>
+                Travel, beautifully arranged.
+            </h2>
+
+            <p>
+                From the first enquiry to your return home,
+                we're here to make your journey simpler.
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+
+            <!-- SERVICE 01 -->
+
+            <a
+                class="service-card"
+                target="_blank"
+                href="https://wa.me/919XXXXXXXXX?text=Hello%20ALASKA%20Travels%20%26%20Consultancy%2C%20I%27m%20looking%20for%20your%20Flight%20Ticket%20Booking%20service.%20I%20would%20like%20to%20know%20more%20details."
+            >
+
+                <div class="service-number">
+                    01
+                </div>
+
+                <div class="service-symbol">
+                    ✈
+                </div>
+
+                <h3>
+                    Flight Ticket Booking
+                </h3>
+
+                <p>
+                    Domestic and international flight
+                    bookings arranged around your journey.
+                </p>
+
+                <span class="service-link">
+                    Enquire on WhatsApp →
+                </span>
+
+            </a>
+
+
+            <!-- SERVICE 02 -->
+
+            <a
+                class="service-card"
+                target="_blank"
+                href="https://wa.me/919XXXXXXXXX?text=Hello%20ALASKA%20Travels%20%26%20Consultancy%2C%20I%27m%20looking%20for%20your%20Visa%20Assistance%20service.%20I%20would%20like%20to%20know%20more%20details."
+            >
+
+                <div class="service-number">
+                    02
+                </div>
+
+                <div class="service-symbol">
+                    ◇
+                </div>
+
+                <h3>
+                    Visa Assistance
+                </h3>
+
+                <p>
+                    Clear guidance and support to help make
+                    your visa process easier.
+                </p>
+
+                <span class="service-link">
+                    Enquire on WhatsApp →
+                </span>
+
+            </a>
+
+
+            <!-- SERVICE 03 -->
+
+            <a
+                class="service-card"
+                target="_blank"
+                href="https://wa.me/919XXXXXXXXX?text=Hello%20ALASKA%20Travels%20%26%20Consultancy%2C%20I%27m%20looking%20for%20your%20Travel%20Package%20service.%20I%20would%20like%20to%20know%20more%20details."
+            >
+
+                <div class="service-number">
+                    03
+                </div>
+
+                <div class="service-symbol">
+                    ◎
+                </div>
+
+                <h3>
+                    Travel Packages
+                </h3>
+
+                <p>
+                    Carefully planned holidays designed around
+                    your destination and preferences.
+                </p>
+
+                <span class="service-link">
+                    Enquire on WhatsApp →
+                </span>
+
+            </a>
+
+
+            <!-- SERVICE 04 -->
+
+            <a
+                class="service-card"
+                target="_blank"
+                href="https://wa.me/919XXXXXXXXX?text=Hello%20ALASKA%20Travels%20%26%20Consultancy%2C%20I%27m%20looking%20for%20your%20Hotel%20Booking%20service.%20I%20would%20like%20to%20know%20more%20details."
+            >
+
+                <div class="service-number">
+                    04
+                </div>
+
+                <div class="service-symbol">
+                    □
+                </div>
+
+                <h3>
+                    Hotel Booking
+                </h3>
+
+                <p>
+                    Comfortable stays selected to complement
+                    your travel plans.
+                </p>
+
+                <span class="service-link">
+                    Enquire on WhatsApp →
+                </span>
+
+            </a>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     DESTINATIONS
+===================================================== -->
+
+<section class="section destinations" id="destinations">
+
+    <div class="container">
+
+        <div class="section-header">
+            <div class="section-label">Curated escapes</div>
+            <h2>Journeys worth remembering.</h2>
+            <p>Explore a collection of destinations selected for unforgettable moments, beautiful places and effortless travel.</p>
+        </div>
+
+        <div class="destination-grid">
+
+            <div class="destination-card large">
+                <div class="destination-image">
+                    <img src="https://i.pinimg.com/736x/74/b7/03/74b703a3e41e0e6ecc5fe9dcb773fb7c.jpg" alt="Dubai" loading="lazy">
+                </div>
+                <div class="destination-content">
+                    <div class="destination-country">United Arab Emirates · 01</div>
+                    <h3>Dubai</h3>
+                    <p>Luxury skylines, desert horizons and unforgettable city experiences.</p>
+                    <a href="dubai.html" class="destination-button">Explore Dubai <span>→</span></a>
+                </div>
+            </div>
+
+            <div class="destination-card">
+                <div class="destination-image">
+                    <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=1400&q=95" alt="Maldives" loading="lazy">
+                </div>
+                <div class="destination-content">
+                    <div class="destination-country">Indian Ocean · 02</div>
+                    <h3>Maldives</h3>
+                    <p>Turquoise waters, private island moments and peaceful escapes.</p>
+                    <a href="maldives.html" class="destination-button">Explore Maldives <span>→</span></a>
+                </div>
+            </div>
+
+            <div class="destination-card">
+                <div class="destination-image">
+                    <img src="https://i.pinimg.com/1200x/47/b5/5e/47b55ebbba5bd93897a1445c5b7bfee7.jpg" alt="Singapore" loading="lazy">
+                </div>
+                <div class="destination-content">
+                    <div class="destination-country">Southeast Asia · 03</div>
+                    <h3>Singapore</h3>
+                    <p>Contemporary design, refined city life and vibrant culture.</p>
+                    <a href="singapore.html" class="destination-button">Explore Singapore <span>→</span></a>
+                </div>
+            </div>
+
+            <div class="destination-card">
+                <div class="destination-image">
+                    <img src="https://i.pinimg.com/1200x/04/59/48/045948317438b136ef092de05129c526.jpg" alt="Thailand" loading="lazy">
+                </div>
+                <div class="destination-content">
+                    <div class="destination-country">Southeast Asia · 04</div>
+                    <h3>Thailand</h3>
+                    <p>Tropical islands, lively cities and unforgettable experiences.</p>
+                    <a href="thailand.html" class="destination-button">Explore Thailand <span>→</span></a>
+                </div>
+            </div>
+
+            <div class="destination-card">
+                <div class="destination-image">
+                    <img src="https://i.pinimg.com/1200x/25/22/bf/2522bf67f59cd6f36f7e2ad142f5ec6c.jpg" alt="Europe" loading="lazy">
+                </div>
+                <div class="destination-content">
+                    <div class="destination-country">Europe · 05</div>
+                    <h3>Europe</h3>
+                    <p>Timeless cities, beautiful landscapes and rich culture.</p>
+                    <a href="europe.html" class="destination-button">Explore Europe <span>→</span></a>
+                </div>
+            </div>
+
+            <div class="destination-card">
+                <div class="destination-image">
+                    <img src="https://i.pinimg.com/1200x/08/2c/aa/082caace9506c7cd4b77f4b18c803307.jpg" alt="Bali" loading="lazy">
+                </div>
+                <div class="destination-content">
+                    <div class="destination-country">Indonesia · 06</div>
+                    <h3>Bali</h3>
+                    <p>Emerald landscapes, quiet retreats and tropical beauty.</p>
+                    <a href="bali.html" class="destination-button">Explore Bali <span>→</span></a>
+                </div>
+            </div>
+
+            <div class="destination-card">
+                <div class="destination-image">
+                    <img src="https://images.unsplash.com/photo-1527668752968-14dc70a27c95?auto=format&fit=crop&w=1400&q=95" alt="Switzerland" loading="lazy">
+                </div>
+                <div class="destination-content">
+                    <div class="destination-country">Central Europe · 07</div>
+                    <h3>Switzerland</h3>
+                    <p>Alpine scenery, pristine lakes and elegant Swiss escapes.</p>
+                    <a href="switzerland.html" class="destination-button">Explore Switzerland <span>→</span></a>
+                </div>
+            </div>
+
+            <div class="destination-card large">
+                <div class="destination-image">
+                    <img src="https://i.pinimg.com/736x/d5/3c/b9/d53cb9d426d69b678ab2125d4aaea51b.jpg" alt="Vietnam" loading="lazy">
+                </div>
+                <div class="destination-content">
+                    <div class="destination-country">Southeast Asia · 08</div>
+                    <h3>Vietnam</h3>
+                    <p>Ancient charm, dramatic landscapes and vibrant modern cities.</p>
+                    <a href="vietnam.html" class="destination-button">Explore Vietnam <span>→</span></a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     VISA SECTION
+===================================================== -->
+
+<section class="section visa">
+
+    <div class="container visa-grid">
+
+
+        <div class="visa-image">
+
+            <img
+                src="https://i.pinimg.com/1200x/87/06/7a/87067ab12bfaeecbb6b92b319a5a8f67.jpg"
+                alt="Visa assistance"
+            >
+
+        </div>
+
+
+        <div class="visa-content">
+
+            <div class="section-label">
+                Visa assistance
+            </div>
+
+
+            <h2>
+                Your destination.
+                Our guidance.
+            </h2>
+
+
+            <p>
+                Visa applications can be complicated.
+                We help you understand the process and
+                prepare with confidence.
+            </p>
+
+
+            <ul class="visa-list">
+
+                <li>
+                    Visa application guidance
+                </li>
+
+                <li>
+                    Document assistance
+                </li>
+
+                <li>
+                    Travel planning support
+                </li>
+
+                <li>
+                    Dedicated enquiry assistance
+                </li>
+
+            </ul>
+
+
+            <a
+                href="https://wa.me/919XXXXXXXXX?text=Hello%20ALASKA%20Travels%20%26%20Consultancy%2C%20I%27m%20looking%20for%20Visa%20Assistance.%20Please%20help%20me%20with%20the%20process."
+                target="_blank"
+                class="primary-button">
+                Enquire About Visa
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     WHY ALASKA
+===================================================== -->
+
+<section class="section why">
+
+    <div class="container">
+
+
+        <div class="section-header center">
+
+            <div class="section-label">
+                Why ALASKA
+            </div>
+
+            <h2>
+                The difference is in the details.
+            </h2>
+
+            <p>
+                We believe great travel begins with great
+                planning and genuine attention.
+            </p>
+
+        </div>
+
+
+        <div class="why-grid">
+
+
+            <div class="why-card">
+
+                <div class="why-number">
+                    01
+                </div>
+
+                <h3>
+                    Personal attention
+                </h3>
+
+                <p>
+                    We listen to what you want from your journey
+                    and help shape the experience around you.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="why-number">
+                    02
+                </div>
+
+                <h3>
+                    Simple planning
+                </h3>
+
+                <p>
+                    Flights, visas, stays and travel packages
+                    brought together without unnecessary complexity.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <div class="why-number">
+                    03
+                </div>
+
+                <h3>
+                    Trusted support
+                </h3>
+
+                <p>
+                    From your first enquiry to your journey,
+                    our team is here when you need us.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     QUOTE
+===================================================== -->
+
+<section class="section quote-section">
+
+    <div class="container">
+
+        <div class="quote">
+
+            <div class="quote-mark">
+                “
+            </div>
+
+            <p>
+                The world is too beautiful
+                to stay in one place.
+            </p>
+
+            <span>
+                Begin your next chapter with ALASKA
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     CONTACT
+===================================================== -->
+
+<section class="section contact" id="contact">
+
+    <div class="container contact-grid">
+
+
+        <div class="contact-info">
+
+            <div class="section-label">
+                Get in touch
+            </div>
+
+
+            <h2>
+                Let's plan somewhere beautiful.
+            </h2>
+
+
+            <p>
+                Tell us where you'd like to go,
+                and we'll help you take the next step.
+            </p>
+
+
+            <div class="contact-details">
+
+
+                <div class="contact-detail">
+
+                    <strong>
+                        WhatsApp
+                    </strong>
+
+                    <span>
+                        +91 9XXXXXXXXX
+                    </span>
+
+                </div>
+
+
+                <div class="contact-detail">
+
+                    <strong>
+                        Office
+                    </strong>
+
+                    <div class="contact-address">
+                        <h3>Visit Us</h3>
+                        <p>
+                            <b>ALASKA</b> Travels & Consultancy<br>
+                            Bellard Road<br>
+                            Kannur, Kerala<br>
+                            PIN – 670001<br>
+                            India
+                        </p>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+        <div class="contact-form">
+
+            <div class="form-title">
+                Start your enquiry
+            </div>
+
+
+            <form onsubmit="sendWhatsApp(event)">
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label>
+                            Your name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Your name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Phone
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="Your phone number"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Service
+                    </label>
+
+                    <select id="service" required>
+
+                        <option value="">
+                            Select a service
+                        </option>
+
+                        <option value="Flight Ticket Booking">
+                            Flight Ticket Booking
+                        </option>
+
+                        <option value="Visa Assistance">
+                            Visa Assistance
+                        </option>
+
+                        <option value="Travel Package">
+                            Travel Package
+                        </option>
+
+                        <option value="Hotel Booking">
+                            Hotel Booking
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Your message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        placeholder="Tell us about your travel plans..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="primary-button form-button">
+
+                    Send enquiry on WhatsApp
+
+                </button>
+
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    <div class="container">
+
+
+        <div class="footer-grid">
+
+
+            <div>
+
+                <div class="footer-logo">
+
+                    <img
+                        src="alaska-logo.jpeg"
+                        alt="ALASKA Travels & Consultancy"
+                    >
+
+                </div>
+
+
+                <p class="footer-about">
+
+                    Premium travel experiences, visa assistance
+                    and flight booking — helping you travel
+                    with confidence.
+
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Explore
+                </h3>
+
+                <a href="#home">
+                    Home
+                </a>
+
+                <a href="#services">
+                    Services
+                </a>
+
+                <a href="#destinations">
+                    Destinations
+                </a>
+
+                <a href="#about">
+                    About
+                </a>
+
+                <a href="#contact">
+                    Contact
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Destinations
+                </h3>
+
+                <a href="dubai.html">
+                    Dubai
+                </a>
+
+                <a href="maldives.html">
+                    Maldives
+                </a>
+
+                <a href="singapore.html">
+                    Singapore
+                </a>
+
+                <a href="thailand.html">
+                    Thailand
+                </a>
+
+                <a href="europe.html">
+                    Europe
+                </a>
+
+                <a href="switzerland.html">
+                    Switzerland
+                </a>
+
+                <a href="bali.html">
+                    Bali
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 ALASKA Travels & Consultancy
+            </span>
+
+            <span>
+                Travel beyond ordinary.
+            </span>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =====================================================
+     FLOATING WHATSAPP
+===================================================== -->
+
+<a
+    href="https://wa.me/919XXXXXXXXX?text=Hello%20ALASKA%20Travels%20%26%20Consultancy%2C%20I%27d%20like%20to%20make%20a%20travel%20enquiry."
+    target="_blank"
+    class="whatsapp"
+    aria-label="Chat with ALASKA on WhatsApp">
+
+    ◇
+
+</a>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+    /* ==============================
+       MOBILE MENU
+    ============================== */
+
+    function toggleMenu() {
+
+        const menu = document.getElementById("navMenu");
+
+        menu.classList.toggle("active");
+
+    }
+
+
+    /* Close mobile menu after clicking */
+
+    document.querySelectorAll(".nav-menu a").forEach(function(link) {
+
+        link.addEventListener("click", function() {
+
+            document
+                .getElementById("navMenu")
+                .classList
+                .remove("active");
+
+        });
+
+    });
+
+
+    /* ==============================
+       CONTACT FORM → WHATSAPP
+    ============================== */
+
+    function sendWhatsApp(event) {
+
+        event.preventDefault();
+
+
+        const name =
+            document.getElementById("name").value.trim();
+
+        const phone =
+            document.getElementById("phone").value.trim();
+
+        const service =
+            document.getElementById("service").value;
+
+        const message =
+            document.getElementById("message").value.trim();
+
+
+        const text =
+`Hello ALASKA Travels & Consultancy,
+
+I would like to make an enquiry.
+
+Name: ${name}
+
+Phone: ${phone}
+
+Service: ${service}
+
+Message:
+${message}
+
+Please provide me with more details.`;
+
+
+        const whatsappURL =
+            "https://wa.me/919XXXXXXXXX?text=" +
+            encodeURIComponent(text);
+
+
+        window.open(whatsappURL, "_blank");
+
+    }
+
+
+    /* ==============================
+       HEADER SHADOW ON SCROLL
+    ============================== */
+
+    window.addEventListener("scroll", function() {
+
+        const header =
+            document.querySelector(".header");
+
+        if (window.scrollY > 50) {
+
+            header.style.boxShadow =
+                "0 8px 30px rgba(0,0,0,0.06)";
+
+        } else {
+
+            header.style.boxShadow = "none";
+
+        }
+
+    });
+
+</script>
+
+
+</body>
+</html>

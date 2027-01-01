@@ -1,0 +1,1475 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vietnam | ALASKA TRAVELS & CONSULTANCY</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "DM Sans", sans-serif;
+            color: #181818;
+            background: #fff;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            width: 100%;
+            display: block;
+        }
+
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        header {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 20;
+
+            padding: 25px 6%;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            color: #fff;
+        }
+
+        .logo {
+            font-family: "Playfair Display", serif;
+            font-size: 20px;
+            letter-spacing: 1px;
+            font-weight: 500;
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            font-size: 13px;
+            position: relative;
+        }
+
+        nav a::after {
+            content: "";
+
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+
+            width: 0;
+            height: 1px;
+
+            background: #fff;
+
+            transition: .3s;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            height: 88vh;
+            min-height: 650px;
+
+            display: flex;
+            align-items: flex-end;
+
+            padding: 0 7% 90px;
+
+            position: relative;
+
+            color: #fff;
+
+            background:
+                linear-gradient(
+                    to top,
+                    rgba(0,0,0,.72),
+                    rgba(0,0,0,.05) 70%
+                ),
+                url("https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=2200&q=90")
+                center/cover no-repeat;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .eyebrow {
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-size: 11px;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 {
+            font-family: "Playfair Display", serif;
+
+            font-size: clamp(55px, 8vw, 100px);
+
+            font-weight: 400;
+            line-height: .95;
+
+            margin-bottom: 25px;
+        }
+
+        .hero p {
+            max-width: 600px;
+
+            font-size: 16px;
+
+            color: rgba(255,255,255,.9);
+        }
+
+
+        /* =========================
+           INTRO
+        ========================= */
+
+        .intro {
+            padding: 120px 8%;
+
+            text-align: center;
+
+            max-width: 1000px;
+
+            margin: auto;
+        }
+
+        .section-label {
+            font-size: 11px;
+
+            text-transform: uppercase;
+
+            letter-spacing: 3px;
+
+            color: #777;
+
+            margin-bottom: 16px;
+        }
+
+        .intro h2 {
+            font-family: "Playfair Display", serif;
+
+            font-size: clamp(36px, 5vw, 58px);
+
+            font-weight: 400;
+
+            margin-bottom: 25px;
+        }
+
+        .intro p {
+            color: #666;
+
+            max-width: 720px;
+
+            margin: auto;
+
+            font-size: 16px;
+        }
+
+
+        /* =========================
+           HIGHLIGHTS
+        ========================= */
+
+        .discover {
+            padding: 20px 7% 120px;
+        }
+
+        .heading {
+            text-align: center;
+
+            margin-bottom: 55px;
+        }
+
+        .heading h2 {
+            font-family: "Playfair Display", serif;
+
+            font-size: 45px;
+
+            font-weight: 400;
+        }
+
+        .destination-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 18px;
+        }
+
+        .destination-card {
+            height: 420px;
+
+            position: relative;
+
+            overflow: hidden;
+        }
+
+        .destination-card img {
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+
+            transition: transform .7s ease;
+        }
+
+        .destination-card:hover img {
+            transform: scale(1.07);
+        }
+
+        .destination-card::after {
+            content: "";
+
+            position: absolute;
+
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    to top,
+                    rgba(0,0,0,.7),
+                    transparent 65%
+                );
+        }
+
+        .destination-info {
+            position: absolute;
+
+            z-index: 2;
+
+            left: 25px;
+            bottom: 25px;
+
+            color: #fff;
+        }
+
+        .destination-info h3 {
+            font-family: "Playfair Display", serif;
+
+            font-size: 28px;
+
+            font-weight: 400;
+        }
+
+        .destination-info p {
+            font-size: 12px;
+
+            opacity: .9;
+        }
+
+
+        /* =========================
+           PACKAGE
+        ========================= */
+
+        .package {
+            background: #f6f5f2;
+
+            padding: 115px 8%;
+        }
+
+        .package-container {
+            max-width: 1100px;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 70px;
+
+            align-items: start;
+        }
+
+        .package h2 {
+            font-family: "Playfair Display", serif;
+
+            font-size: 50px;
+
+            font-weight: 400;
+
+            line-height: 1.1;
+
+            margin-bottom: 25px;
+        }
+
+        .package-description {
+            color: #666;
+
+            font-size: 15px;
+
+            margin-bottom: 25px;
+        }
+
+        .price {
+            font-family: "Playfair Display", serif;
+
+            font-size: 38px;
+
+            margin-top: 30px;
+        }
+
+        .price small {
+            font-family: "DM Sans", sans-serif;
+
+            font-size: 12px;
+
+            color: #777;
+        }
+
+        .package-details {
+            border-top: 1px solid #ddd;
+        }
+
+        .detail {
+            display: flex;
+
+            justify-content: space-between;
+
+            padding: 18px 0;
+
+            border-bottom: 1px solid #ddd;
+
+            font-size: 14px;
+        }
+
+        .detail strong {
+            font-weight: 600;
+        }
+
+
+        /* =========================
+           ITINERARY
+        ========================= */
+
+        .itinerary {
+            padding: 120px 8%;
+        }
+
+        .itinerary-container {
+            max-width: 950px;
+
+            margin: auto;
+        }
+
+        .day {
+            display: grid;
+
+            grid-template-columns:
+                90px 1fr;
+
+            gap: 30px;
+
+            padding: 32px 0;
+
+            border-bottom: 1px solid #ddd;
+        }
+
+        .day-number {
+            font-family: "Playfair Display", serif;
+
+            font-size: 28px;
+        }
+
+        .day h3 {
+            font-size: 18px;
+
+            margin-bottom: 8px;
+        }
+
+        .day p {
+            font-size: 14px;
+
+            color: #666;
+        }
+
+
+        /* =========================
+           GALLERY
+        ========================= */
+
+        .gallery {
+            padding: 0 7% 120px;
+        }
+
+        .gallery-grid {
+            display: grid;
+
+            grid-template-columns:
+                2fr 1fr 1fr;
+
+            grid-template-rows:
+                260px 260px;
+
+            gap: 12px;
+        }
+
+        .gallery-item {
+            overflow: hidden;
+        }
+
+        .gallery-item img {
+            height: 100%;
+
+            object-fit: cover;
+
+            transition: .6s;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        .gallery-item:first-child {
+            grid-row: span 2;
+        }
+
+
+        /* =========================
+           INCLUSIONS
+        ========================= */
+
+        .included {
+            background: #111;
+
+            color: #fff;
+
+            padding: 110px 8%;
+        }
+
+        .included-container {
+            max-width: 1050px;
+
+            margin: auto;
+        }
+
+        .included h2 {
+            font-family: "Playfair Display", serif;
+
+            font-size: 48px;
+
+            font-weight: 400;
+
+            margin-bottom: 45px;
+        }
+
+        .included-grid {
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 0 40px;
+        }
+
+        .included-item {
+            border-top:
+                1px solid
+                rgba(255,255,255,.2);
+
+            padding: 18px 0;
+
+            font-size: 14px;
+
+            color: #ddd;
+        }
+
+        .included-item::before {
+            content: "✓";
+
+            margin-right: 12px;
+        }
+
+
+        /* =========================
+           CTA
+        ========================= */
+
+        .cta {
+            min-height: 520px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            text-align: center;
+
+            padding: 80px 25px;
+
+            color: #fff;
+
+            background:
+                linear-gradient(
+                    rgba(0,0,0,.52),
+                    rgba(0,0,0,.65)
+                ),
+                url("https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?auto=format&fit=crop&w=2200&q=90")
+                center/cover no-repeat;
+        }
+
+        .cta-content {
+            max-width: 700px;
+        }
+
+        .cta h2 {
+            font-family: "Playfair Display", serif;
+
+            font-size: clamp(42px, 6vw, 70px);
+
+            font-weight: 400;
+
+            margin-bottom: 20px;
+        }
+
+        .cta p {
+            margin-bottom: 35px;
+
+            opacity: .9;
+        }
+
+        .cta-button {
+            display: inline-block;
+
+            background: #fff;
+
+            color: #111;
+
+            padding: 15px 32px;
+
+            font-size: 12px;
+
+            text-transform: uppercase;
+
+            letter-spacing: 1.5px;
+
+            transition: .3s;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+
+            background: #eee;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            background: #0b0b0b;
+
+            color: #999;
+
+            text-align: center;
+
+            padding: 35px 20px;
+
+            font-size: 12px;
+        }
+
+        footer strong {
+            color: #fff;
+        }
+
+
+        /* =========================
+           TABLET
+        ========================= */
+
+        @media(max-width: 900px) {
+
+            .destination-grid {
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+            .package-container {
+                grid-template-columns: 1fr;
+
+                gap: 50px;
+            }
+
+            .gallery-grid {
+                grid-template-columns:
+                    1fr 1fr;
+
+                grid-template-rows:
+                    250px 250px 250px;
+            }
+
+            .gallery-item:first-child {
+                grid-column: span 2;
+
+                grid-row: span 1;
+            }
+
+        }
+
+
+        /* =========================
+           MOBILE
+        ========================= */
+
+        @media(max-width: 600px) {
+
+            header {
+                padding: 20px;
+            }
+
+            .logo {
+                font-size: 16px;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .hero {
+                height: 75vh;
+
+                min-height: 560px;
+
+                padding:
+                    0 25px 55px;
+            }
+
+            .hero h1 {
+                font-size: 58px;
+            }
+
+            .intro {
+                padding:
+                    80px 25px;
+            }
+
+            .discover {
+                padding:
+                    20px 20px 80px;
+            }
+
+            .destination-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .destination-card {
+                height: 390px;
+            }
+
+            .package,
+            .itinerary,
+            .included {
+                padding:
+                    80px 25px;
+            }
+
+            .package h2,
+            .included h2 {
+                font-size: 40px;
+            }
+
+            .day {
+                grid-template-columns:
+                    55px 1fr;
+
+                gap: 15px;
+            }
+
+            .gallery {
+                padding:
+                    0 20px 80px;
+            }
+
+            .gallery-grid {
+                display: grid;
+
+                grid-template-columns: 1fr;
+
+                grid-template-rows:
+                    repeat(5, 230px);
+            }
+
+            .gallery-item:first-child {
+                grid-column: auto;
+            }
+
+            .included-grid {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+<!-- =========================================
+     HEADER
+========================================= -->
+
+<header>
+
+    <a href="index.html" class="logo">
+        ALASKA TRAVELS & CONSULTANCY
+    </a>
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="index.html#destinations">
+            Destinations
+        </a>
+
+        <a href="index.html#packages">
+            Packages
+        </a>
+
+        <a href="index.html#about">
+            About
+        </a>
+
+        <a href="index.html#contact">
+            Contact
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+<!-- =========================================
+     HERO
+========================================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="eyebrow">
+            Southeast Asia · Vietnam
+        </div>
+
+        <h1>
+            Vietnam
+        </h1>
+
+        <p>
+            Discover ancient cities, breathtaking bays,
+            vibrant streets and unforgettable landscapes
+            across Vietnam.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     INTRO
+========================================= -->
+
+<section class="intro">
+
+    <div class="section-label">
+        The Destination
+    </div>
+
+    <h2>
+        Where timeless beauty comes alive.
+    </h2>
+
+    <p>
+        Vietnam is a destination of contrasts — from the energy
+        of Hanoi and Ho Chi Minh City to peaceful rice terraces,
+        historic towns and spectacular coastal landscapes.
+        Experience fascinating culture, incredible food and
+        unforgettable scenery in one remarkable journey.
+    </p>
+
+</section>
+
+
+
+<!-- =========================================
+     HIGHLIGHTS
+========================================= -->
+
+<section class="discover">
+
+    <div class="heading">
+
+        <div class="section-label">
+            Explore
+        </div>
+
+        <h2>
+            Vietnam Highlights
+        </h2>
+
+    </div>
+
+
+    <div class="destination-grid">
+
+
+        <!-- HANOI -->
+
+        <div class="destination-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1509030450996-dd1a26dda07a?auto=format&fit=crop&w=1200&q=90"
+                alt="Hanoi Vietnam">
+
+            <div class="destination-info">
+
+                <h3>
+                    Hanoi
+                </h3>
+
+                <p>
+                    Culture · History · Old Quarter
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- HALONG BAY -->
+
+        <div class="destination-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=1200&q=90"
+                alt="Ha Long Bay Vietnam">
+
+            <div class="destination-info">
+
+                <h3>
+                    Ha Long Bay
+                </h3>
+
+                <p>
+                    Islands · Cruises · Nature
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- HOI AN -->
+
+        <div class="destination-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?auto=format&fit=crop&w=1200&q=90"
+                alt="Hoi An Vietnam">
+
+            <div class="destination-info">
+
+                <h3>
+                    Hoi An
+                </h3>
+
+                <p>
+                    Heritage · Lanterns · Culture
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- HO CHI MINH -->
+
+        <div class="destination-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=1200&q=90"
+                alt="Ho Chi Minh City Vietnam">
+
+            <div class="destination-info">
+
+                <h3>
+                    Ho Chi Minh City
+                </h3>
+
+                <p>
+                    City Life · Food · History
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     PACKAGE
+========================================= -->
+
+<section class="package">
+
+    <div class="package-container">
+
+
+        <div>
+
+            <div class="section-label">
+                Signature Journey
+            </div>
+
+            <h2>
+                Vietnam Escape
+            </h2>
+
+            <p class="package-description">
+
+                Explore Vietnam through a carefully planned
+                journey combining cultural discovery, scenic
+                experiences and time to relax.
+
+            </p>
+
+
+            <!--
+                TEMPORARY PRICE
+                Replace when client gives final price.
+            -->
+
+            <div class="price">
+
+                ₹39,999
+
+                <small>
+                    / person*
+                </small>
+
+            </div>
+
+            <p style="
+                font-size:12px;
+                color:#888;
+                margin-top:8px;
+            ">
+
+                *Indicative package price. Final price depends
+                on travel dates and selected inclusions.
+
+            </p>
+
+        </div>
+
+
+
+        <div class="package-details">
+
+
+            <div class="detail">
+
+                <span>
+                    Duration
+                </span>
+
+                <strong>
+                    5 Nights / 6 Days
+                </strong>
+
+            </div>
+
+
+            <div class="detail">
+
+                <span>
+                    Destination
+                </span>
+
+                <strong>
+                    Vietnam
+                </strong>
+
+            </div>
+
+
+            <div class="detail">
+
+                <span>
+                    Accommodation
+                </span>
+
+                <strong>
+                    Selected Hotels
+                </strong>
+
+            </div>
+
+
+            <div class="detail">
+
+                <span>
+                    Meals
+                </span>
+
+                <strong>
+                    Breakfast
+                </strong>
+
+            </div>
+
+
+            <div class="detail">
+
+                <span>
+                    Airport Transfers
+                </span>
+
+                <strong>
+                    Included
+                </strong>
+
+            </div>
+
+
+            <div class="detail">
+
+                <span>
+                    Flights
+                </span>
+
+                <strong>
+                    On Request
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     ITINERARY
+========================================= -->
+
+<section class="itinerary">
+
+    <div class="heading">
+
+        <div class="section-label">
+            Suggested Itinerary
+        </div>
+
+        <h2>
+            Your Vietnam Journey
+        </h2>
+
+    </div>
+
+
+    <div class="itinerary-container">
+
+
+        <div class="day">
+
+            <div class="day-number">
+                01
+            </div>
+
+            <div>
+
+                <h3>
+                    Arrival in Vietnam
+                </h3>
+
+                <p>
+                    Arrive in Vietnam, meet your representative
+                    and transfer to your hotel. Enjoy the evening
+                    at your own pace.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="day">
+
+            <div class="day-number">
+                02
+            </div>
+
+            <div>
+
+                <h3>
+                    Discover Hanoi
+                </h3>
+
+                <p>
+                    Explore the historic streets of Hanoi,
+                    discover its cultural landmarks and experience
+                    the atmosphere of the Old Quarter.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="day">
+
+            <div class="day-number">
+                03
+            </div>
+
+            <div>
+
+                <h3>
+                    Ha Long Bay
+                </h3>
+
+                <p>
+                    Experience the spectacular scenery of Ha Long Bay
+                    with its limestone islands and beautiful waters.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="day">
+
+            <div class="day-number">
+                04
+            </div>
+
+            <div>
+
+                <h3>
+                    Hoi An
+                </h3>
+
+                <p>
+                    Discover the charm of Hoi An, known for its
+                    historic architecture, lantern-lit streets
+                    and traditional atmosphere.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="day">
+
+            <div class="day-number">
+                05
+            </div>
+
+            <div>
+
+                <h3>
+                    Ho Chi Minh City
+                </h3>
+
+                <p>
+                    Explore the vibrant streets, cultural attractions
+                    and fascinating history of Ho Chi Minh City.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="day">
+
+            <div class="day-number">
+                06
+            </div>
+
+            <div>
+
+                <h3>
+                    Departure
+                </h3>
+
+                <p>
+                    Check out from your hotel and transfer to the
+                    airport for your return journey.
+                </p>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     GALLERY
+========================================= -->
+
+<section class="gallery">
+
+    <div class="heading">
+
+        <div class="section-label">
+            The Experience
+        </div>
+
+        <h2>
+            Moments in Vietnam
+        </h2>
+
+    </div>
+
+
+    <div class="gallery-grid">
+
+
+        <div class="gallery-item">
+
+            <img
+                src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=1500&q=90"
+                alt="Vietnam">
+
+        </div>
+
+
+        <div class="gallery-item">
+
+            <img
+                src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=1000&q=90"
+                alt="Vietnam landscape">
+
+        </div>
+
+
+        <div class="gallery-item">
+
+            <img
+                src="https://images.unsplash.com/photo-1509030450996-dd1a26dda07a?auto=format&fit=crop&w=1000&q=90"
+                alt="Hanoi Vietnam">
+
+        </div>
+
+
+        <div class="gallery-item">
+
+            <img
+                src="https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?auto=format&fit=crop&w=1000&q=90"
+                alt="Hoi An Vietnam">
+
+        </div>
+
+
+        <div class="gallery-item">
+
+            <img
+                src="https://images.unsplash.com/photo-1583417319070-4a69db38a482?auto=format&fit=crop&w=1000&q=90"
+                alt="Vietnam city">
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     INCLUSIONS
+========================================= -->
+
+<section class="included">
+
+    <div class="included-container">
+
+        <div class="section-label" style="color:#aaa;">
+            Package Information
+        </div>
+
+        <h2>
+            What's Included
+        </h2>
+
+
+        <div class="included-grid">
+
+            <div class="included-item">
+                Hotel accommodation
+            </div>
+
+            <div class="included-item">
+                Daily breakfast
+            </div>
+
+            <div class="included-item">
+                Airport transfers
+            </div>
+
+            <div class="included-item">
+                Selected sightseeing
+            </div>
+
+            <div class="included-item">
+                Local transportation
+            </div>
+
+            <div class="included-item">
+                Travel assistance
+            </div>
+
+            <div class="included-item">
+                Destination support
+            </div>
+
+            <div class="included-item">
+                Customized itinerary assistance
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     CTA
+========================================= -->
+
+<section class="cta">
+
+    <div class="cta-content">
+
+        <div class="eyebrow">
+            Plan Your Journey
+        </div>
+
+        <h2>
+            Vietnam is waiting.
+        </h2>
+
+        <p>
+            Tell us your travel dates and preferences.
+            Our team will help you plan your Vietnam experience.
+        </p>
+
+
+        <!--
+            Replace 910000000000 with the client's
+            actual WhatsApp number.
+        -->
+
+        <a
+            href="https://wa.me/910000000000?text=Hello%20ALASKA%20TRAVELS%20%26%20CONSULTANCY%2C%20I%20am%20interested%20in%20the%20Vietnam%20package."
+            target="_blank"
+            class="cta-button">
+
+            Enquire About Vietnam
+
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<footer>
+
+    <strong>
+        ALASKA TRAVELS & CONSULTANCY
+    </strong>
+
+    <br><br>
+
+    Explore. Dream. Discover.
+
+    <br><br>
+
+    © 2026 ALASKA TRAVELS & CONSULTANCY. All rights reserved.
+
+</footer>
+
+
+</body>
+</html>
+
+

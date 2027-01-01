@@ -1,0 +1,2043 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bali Holidays | Travel Bee Tours & Travels</title>
+
+<meta name="description"
+content="Explore Bali with Travel Bee Tours & Travels. Customizable Bali holiday packages, hotels, flights, transfers and travel assistance from Mattannur, Kerala.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================
+   ROOT
+========================= */
+
+:root{
+    --green:#123f35;
+    --green-dark:#092c25;
+    --green-light:#eaf3ef;
+    --cream:#f7f4ec;
+    --gold:#c79b52;
+    --gold-light:#e7c98e;
+    --white:#ffffff;
+    --black:#111715;
+    --text:#34403c;
+    --muted:#707b76;
+    --border:#e5e7e3;
+    --shadow:0 20px 60px rgba(15,35,29,.10);
+    --radius:24px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"DM Sans",sans-serif;
+    background:var(--cream);
+    color:var(--text);
+    line-height:1.6;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button,
+input,
+select,
+textarea{
+    font:inherit;
+}
+
+.container{
+    width:min(1180px,92%);
+    margin:auto;
+}
+
+section{
+    padding:100px 0;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:100;
+    padding:22px 0;
+    transition:.3s;
+}
+
+header.scrolled{
+    position:fixed;
+    background:rgba(9,44,37,.96);
+    backdrop-filter:blur(15px);
+    padding:14px 0;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.nav{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:white;
+}
+
+.logo-mark{
+    width:46px;
+    height:46px;
+    border-radius:14px;
+    background:white;
+    display:grid;
+    place-items:center;
+    overflow:hidden;
+}
+
+.logo-mark img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    padding:5px;
+}
+
+.logo-text{
+    display:flex;
+    flex-direction:column;
+    line-height:1.05;
+}
+
+.logo-text strong{
+    font-family:"Manrope",sans-serif;
+    font-size:17px;
+    letter-spacing:.4px;
+}
+
+.logo-text span{
+    font-size:9px;
+    letter-spacing:2px;
+    margin-top:5px;
+    opacity:.8;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    color:white;
+    font-size:14px;
+}
+
+.nav-links a{
+    opacity:.9;
+    transition:.25s;
+}
+
+.nav-links a:hover{
+    color:var(--gold-light);
+}
+
+.nav-btn{
+    background:white;
+    color:var(--green);
+    padding:12px 20px;
+    border-radius:100px;
+    font-weight:700;
+}
+
+.menu-btn{
+    display:none;
+    border:0;
+    background:none;
+    color:white;
+    font-size:28px;
+    cursor:pointer;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:92vh;
+    position:relative;
+    display:flex;
+    align-items:flex-end;
+    overflow:hidden;
+    color:white;
+    background:
+        linear-gradient(
+            180deg,
+            rgba(4,28,23,.25),
+            rgba(4,28,23,.35) 40%,
+            rgba(4,28,23,.9)
+        ),
+        url("https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=2200&q=90")
+        center/cover no-repeat;
+}
+
+.hero-content{
+    width:100%;
+    padding:150px 0 90px;
+}
+
+.hero-tag{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:8px 14px;
+    border:1px solid rgba(255,255,255,.3);
+    background:rgba(255,255,255,.1);
+    backdrop-filter:blur(10px);
+    border-radius:100px;
+    font-size:12px;
+    letter-spacing:1.2px;
+    text-transform:uppercase;
+    margin-bottom:25px;
+}
+
+.hero h1{
+    max-width:800px;
+    font-family:"Playfair Display",serif;
+    font-size:clamp(55px,8vw,105px);
+    line-height:.95;
+    font-weight:600;
+    letter-spacing:-3px;
+}
+
+.hero h1 span{
+    color:var(--gold-light);
+}
+
+.hero-description{
+    max-width:620px;
+    margin-top:28px;
+    font-size:17px;
+    color:rgba(255,255,255,.86);
+}
+
+.hero-actions{
+    display:flex;
+    gap:14px;
+    margin-top:35px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    padding:15px 24px;
+    border-radius:100px;
+    font-weight:700;
+    transition:.3s;
+}
+
+.btn-primary{
+    background:white;
+    color:var(--green);
+}
+
+.btn-primary:hover{
+    transform:translateY(-3px);
+}
+
+.btn-outline{
+    border:1px solid rgba(255,255,255,.45);
+    color:white;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(8px);
+}
+
+.btn-outline:hover{
+    background:white;
+    color:var(--green);
+}
+
+/* =========================
+   INTRO
+========================= */
+
+.intro{
+    background:white;
+}
+
+.intro-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+
+.eyebrow{
+    color:var(--gold);
+    font-size:12px;
+    font-weight:800;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    margin-bottom:15px;
+}
+
+.section-title{
+    font-family:"Playfair Display",serif;
+    color:var(--green);
+    font-size:clamp(40px,5vw,65px);
+    line-height:1.02;
+    letter-spacing:-1.5px;
+}
+
+.section-text{
+    margin-top:22px;
+    color:var(--muted);
+    max-width:560px;
+    font-size:16px;
+}
+
+.intro-image{
+    height:560px;
+    border-radius:30px;
+    overflow:hidden;
+    position:relative;
+}
+
+.intro-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.intro-card{
+    position:absolute;
+    bottom:25px;
+    left:25px;
+    right:25px;
+    padding:22px;
+    border-radius:20px;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(12px);
+}
+
+.intro-card strong{
+    display:block;
+    color:var(--green);
+    font-size:18px;
+}
+
+.intro-card span{
+    display:block;
+    color:var(--muted);
+    font-size:13px;
+    margin-top:4px;
+}
+
+/* =========================
+   HIGHLIGHTS
+========================= */
+
+.highlights{
+    background:var(--green);
+    color:white;
+}
+
+.highlights .section-title{
+    color:white;
+}
+
+.highlights .section-text{
+    color:rgba(255,255,255,.7);
+}
+
+.highlight-grid{
+    margin-top:55px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.highlight{
+    padding:30px 24px;
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:22px;
+    background:rgba(255,255,255,.05);
+    transition:.3s;
+}
+
+.highlight:hover{
+    transform:translateY(-6px);
+    background:rgba(255,255,255,.08);
+}
+
+.highlight-icon{
+    font-size:28px;
+    margin-bottom:22px;
+}
+
+.highlight h3{
+    font-size:18px;
+    margin-bottom:8px;
+}
+
+.highlight p{
+    color:rgba(255,255,255,.65);
+    font-size:14px;
+}
+
+/* =========================
+   EXPERIENCES
+========================= */
+
+.experiences{
+    background:var(--cream);
+}
+
+.experience-grid{
+    margin-top:55px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.experience{
+    background:white;
+    border-radius:24px;
+    overflow:hidden;
+    box-shadow:0 10px 35px rgba(0,0,0,.05);
+}
+
+.experience-image{
+    height:270px;
+    overflow:hidden;
+}
+
+.experience-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.6s;
+}
+
+.experience:hover img{
+    transform:scale(1.06);
+}
+
+.experience-body{
+    padding:25px;
+}
+
+.experience-body h3{
+    font-family:"Playfair Display",serif;
+    color:var(--green);
+    font-size:26px;
+}
+
+.experience-body p{
+    color:var(--muted);
+    font-size:14px;
+    margin-top:9px;
+}
+
+/* =========================
+   PLACES
+========================= */
+
+.places{
+    background:white;
+}
+
+.places-grid{
+    margin-top:55px;
+    display:grid;
+    grid-template-columns:1.3fr .7fr;
+    grid-template-rows:250px 250px;
+    gap:18px;
+}
+
+.place{
+    position:relative;
+    overflow:hidden;
+    border-radius:25px;
+}
+
+.place:first-child{
+    grid-row:span 2;
+}
+
+.place img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.place:hover img{
+    transform:scale(1.05);
+}
+
+.place-overlay{
+    position:absolute;
+    inset:0;
+    display:flex;
+    align-items:flex-end;
+    padding:28px;
+    background:linear-gradient(transparent 35%,rgba(0,0,0,.75));
+    color:white;
+}
+
+.place-overlay h3{
+    font-family:"Playfair Display",serif;
+    font-size:28px;
+}
+
+.place-overlay p{
+    font-size:12px;
+    opacity:.8;
+}
+
+/* =========================
+   CUSTOM HOLIDAY
+========================= */
+
+.custom{
+    background:#edf3ef;
+}
+
+.custom-box{
+    background:var(--green);
+    border-radius:35px;
+    padding:70px;
+    color:white;
+    display:grid;
+    grid-template-columns:1.2fr .8fr;
+    gap:60px;
+    align-items:center;
+    overflow:hidden;
+    position:relative;
+}
+
+.custom-box::after{
+    content:"BALI";
+    position:absolute;
+    right:-30px;
+    bottom:-90px;
+    font-family:"Playfair Display",serif;
+    font-size:230px;
+    color:rgba(255,255,255,.035);
+}
+
+.custom-box .section-title{
+    color:white;
+}
+
+.custom-box .section-text{
+    color:rgba(255,255,255,.7);
+}
+
+.custom-list{
+    margin-top:30px;
+    display:grid;
+    gap:13px;
+}
+
+.custom-list div{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:14px;
+}
+
+.check{
+    width:25px;
+    height:25px;
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+    background:rgba(255,255,255,.1);
+    color:var(--gold-light);
+}
+
+.custom-actions{
+    position:relative;
+    z-index:2;
+}
+
+.custom-card{
+    background:white;
+    color:var(--text);
+    padding:35px;
+    border-radius:25px;
+    box-shadow:0 20px 60px rgba(0,0,0,.15);
+}
+
+.custom-card h3{
+    font-family:"Playfair Display",serif;
+    color:var(--green);
+    font-size:30px;
+}
+
+.custom-card p{
+    margin-top:10px;
+    color:var(--muted);
+    font-size:14px;
+}
+
+.custom-card .btn{
+    margin-top:25px;
+    width:100%;
+    background:var(--gold);
+    color:white;
+}
+
+/* =========================
+   ITINERARY
+========================= */
+
+.itinerary{
+    background:var(--cream);
+}
+
+.itinerary-grid{
+    margin-top:55px;
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:12px;
+}
+
+.day{
+    background:white;
+    border-radius:20px;
+    padding:25px 20px;
+    border:1px solid var(--border);
+}
+
+.day-number{
+    color:var(--gold);
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:1.5px;
+    font-weight:800;
+}
+
+.day h3{
+    color:var(--green);
+    margin-top:10px;
+    font-size:18px;
+}
+
+.day p{
+    color:var(--muted);
+    font-size:13px;
+    margin-top:8px;
+}
+
+/* =========================
+   INCLUDES
+========================= */
+
+.includes{
+    background:white;
+}
+
+.includes-grid{
+    margin-top:55px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.include-box{
+    padding:35px;
+    border-radius:25px;
+    background:var(--cream);
+}
+
+.include-box h3{
+    color:var(--green);
+    font-size:22px;
+    margin-bottom:22px;
+}
+
+.include-box ul{
+    list-style:none;
+    display:grid;
+    gap:13px;
+}
+
+.include-box li{
+    color:var(--muted);
+    font-size:14px;
+    display:flex;
+    gap:10px;
+}
+
+.include-box li::before{
+    content:"✓";
+    color:var(--gold);
+    font-weight:800;
+}
+
+.exclude li::before{
+    content:"—";
+}
+
+/* =========================
+   FAQ
+========================= */
+
+.faq{
+    background:var(--cream);
+}
+
+.faq-container{
+    max-width:850px;
+    margin:50px auto 0;
+}
+
+.faq-item{
+    background:white;
+    margin-bottom:12px;
+    border-radius:18px;
+    overflow:hidden;
+}
+
+.faq-question{
+    width:100%;
+    border:0;
+    background:white;
+    padding:22px 25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    text-align:left;
+    cursor:pointer;
+    color:var(--green);
+    font-weight:700;
+}
+
+.faq-question span{
+    font-size:22px;
+    transition:.3s;
+}
+
+.faq-answer{
+    max-height:0;
+    overflow:hidden;
+    transition:.35s ease;
+}
+
+.faq-answer p{
+    padding:0 25px 22px;
+    color:var(--muted);
+    font-size:14px;
+}
+
+.faq-item.active .faq-answer{
+    max-height:200px;
+}
+
+.faq-item.active .faq-question span{
+    transform:rotate(45deg);
+}
+
+/* =========================
+   CTA
+========================= */
+
+.cta{
+    padding:0 0 100px;
+    background:var(--cream);
+}
+
+.cta-box{
+    min-height:500px;
+    border-radius:35px;
+    overflow:hidden;
+    position:relative;
+    color:white;
+    display:flex;
+    align-items:center;
+    padding:70px;
+    background:
+        linear-gradient(90deg,rgba(5,35,28,.9),rgba(5,35,28,.35)),
+        url("https://images.unsplash.com/photo-1539367628448-4bc5c9d171c8?auto=format&fit=crop&w=1800&q=90")
+        center/cover;
+}
+
+.cta-content{
+    max-width:650px;
+}
+
+.cta h2{
+    font-family:"Playfair Display",serif;
+    font-size:clamp(42px,6vw,72px);
+    line-height:1;
+}
+
+.cta p{
+    margin-top:20px;
+    color:rgba(255,255,255,.8);
+    max-width:520px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact{
+    background:var(--green-dark);
+    color:white;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:80px;
+}
+
+.contact .section-title{
+    color:white;
+}
+
+.contact .section-text{
+    color:rgba(255,255,255,.65);
+}
+
+.contact-details{
+    margin-top:35px;
+    display:grid;
+    gap:20px;
+}
+
+.contact-item{
+    display:flex;
+    gap:15px;
+    align-items:flex-start;
+}
+
+.contact-icon{
+    width:42px;
+    height:42px;
+    border-radius:12px;
+    background:rgba(255,255,255,.08);
+    display:grid;
+    place-items:center;
+}
+
+.contact-item strong{
+    display:block;
+}
+
+.contact-item span{
+    display:block;
+    color:rgba(255,255,255,.6);
+    font-size:14px;
+    margin-top:3px;
+}
+
+.contact-card{
+    background:white;
+    color:var(--text);
+    padding:35px;
+    border-radius:28px;
+}
+
+.contact-card h3{
+    font-family:"Playfair Display",serif;
+    color:var(--green);
+    font-size:30px;
+}
+
+.contact-card p{
+    color:var(--muted);
+    margin-top:10px;
+    font-size:14px;
+}
+
+.contact-buttons{
+    display:grid;
+    gap:12px;
+    margin-top:25px;
+}
+
+.contact-buttons a{
+    padding:15px;
+    border-radius:14px;
+    background:var(--green-light);
+    color:var(--green);
+    font-weight:700;
+    text-align:center;
+    transition:.25s;
+}
+
+.contact-buttons a:hover{
+    background:var(--green);
+    color:white;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#061d18;
+    color:white;
+    padding:35px 0;
+}
+
+.footer-inner{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+}
+
+.footer-copy{
+    color:rgba(255,255,255,.5);
+    font-size:12px;
+}
+
+.footer-social{
+    display:flex;
+    gap:15px;
+    font-size:13px;
+}
+
+.footer-social a{
+    color:rgba(255,255,255,.7);
+}
+
+.footer-social a:hover{
+    color:white;
+}
+
+/* =========================
+   WHATSAPP
+========================= */
+
+.whatsapp{
+    position:fixed;
+    right:22px;
+    bottom:22px;
+    width:58px;
+    height:58px;
+    border-radius:50%;
+    background:#25D366;
+    color:white;
+    display:grid;
+    place-items:center;
+    font-size:27px;
+    z-index:200;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+    transition:.3s;
+}
+
+.whatsapp:hover{
+    transform:translateY(-5px) scale(1.05);
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:900px){
+
+    .nav-links{
+        display:none;
+        position:absolute;
+        top:80px;
+        left:4%;
+        right:4%;
+        padding:25px;
+        background:var(--green-dark);
+        border-radius:20px;
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .nav-btn{
+        width:100%;
+        text-align:center;
+    }
+
+    .intro-grid,
+    .custom-box,
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .highlight-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .experience-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .itinerary-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .custom-box{
+        padding:40px 25px;
+    }
+
+    .contact-grid{
+        gap:45px;
+    }
+}
+
+@media(max-width:650px){
+
+    section{
+        padding:75px 0;
+    }
+
+    .hero{
+        min-height:90vh;
+    }
+
+    .hero-content{
+        padding:130px 0 60px;
+    }
+
+    .hero h1{
+        font-size:58px;
+        letter-spacing:-2px;
+    }
+
+    .hero-description{
+        font-size:15px;
+    }
+
+    .intro-image{
+        height:430px;
+    }
+
+    .highlight-grid,
+    .experience-grid,
+    .includes-grid,
+    .itinerary-grid{
+        grid-template-columns:1fr;
+    }
+
+    .places-grid{
+        display:grid;
+        grid-template-columns:1fr;
+        grid-template-rows:280px 200px 200px;
+    }
+
+    .place:first-child{
+        grid-row:auto;
+    }
+
+    .cta-box{
+        padding:45px 25px;
+        min-height:480px;
+    }
+
+    .footer-inner{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .logo-text strong{
+        font-size:15px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header id="header">
+
+<div class="container nav">
+
+<a href="index.html" class="logo">
+
+    <div class="logo-mark">
+        <img src="logo.png" alt="Travel Bee Tours & Travels">
+    </div>
+
+    <div class="logo-text">
+        <strong>TRAVEL BEE</strong>
+        <span>TOURS & TRAVELS</span>
+    </div>
+
+</a>
+
+<nav class="nav-links" id="navLinks">
+
+    <a href="index.html">Home</a>
+    <a href="#experience">Experiences</a>
+    <a href="#places">Places</a>
+    <a href="#custom">Custom Trip</a>
+    <a href="#faq">FAQ</a>
+
+    <a class="nav-btn"
+       href="https://wa.me/917034066705?text=Hello%20Travel%20Bee,%20I%20am%20interested%20in%20a%20Bali%20trip."
+       target="_blank">
+       Plan My Trip
+    </a>
+
+</nav>
+
+<button class="menu-btn" id="menuBtn">☰</button>
+
+</div>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero">
+
+<div class="container hero-content">
+
+    <div class="hero-tag">
+        ✦ Bali, Indonesia
+    </div>
+
+    <h1>
+        Where the island<br>
+        <span>feels like a dream.</span>
+    </h1>
+
+    <p class="hero-description">
+        From peaceful temples and emerald rice terraces to tropical beaches
+        and unforgettable sunsets, let us create your Bali journey your way.
+    </p>
+
+    <div class="hero-actions">
+
+        <a href="#custom" class="btn btn-primary">
+            Build My Bali Trip
+        </a>
+
+        <a href="#experience" class="btn btn-outline">
+            Explore Bali
+        </a>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     INTRO
+========================= -->
+
+<section class="intro">
+
+<div class="container intro-grid">
+
+<div>
+
+    <div class="eyebrow">
+        Discover Bali
+    </div>
+
+    <h2 class="section-title">
+        More than a holiday.<br>
+        A feeling you'll remember.
+    </h2>
+
+    <p class="section-text">
+        Bali brings together tropical landscapes, ancient culture,
+        beautiful beaches, peaceful retreats and vibrant local life.
+        Whether you want a relaxing escape, a romantic holiday,
+        an adventure or a family trip, your itinerary can be customized
+        around the way you want to travel.
+    </p>
+
+    <a href="#custom"
+       class="btn"
+       style="margin-top:28px;background:var(--green);color:white;">
+       Customize Your Journey
+    </a>
+
+</div>
+
+<div class="intro-image">
+
+    <img
+    src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1200&q=85"
+    alt="Bali temple and tropical landscape">
+
+    <div class="intro-card">
+        <strong>Island of the Gods</strong>
+        <span>Bali • Indonesia</span>
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     HIGHLIGHTS
+========================= -->
+
+<section class="highlights">
+
+<div class="container">
+
+    <div class="eyebrow">
+        Why Bali
+    </div>
+
+    <h2 class="section-title">
+        One island.<br>
+        So many ways to experience it.
+    </h2>
+
+    <p class="section-text">
+        Mix beaches, culture, adventure, relaxation and local experiences
+        into one personalized holiday.
+    </p>
+
+    <div class="highlight-grid">
+
+        <div class="highlight">
+            <div class="highlight-icon">🌴</div>
+            <h3>Tropical Beaches</h3>
+            <p>
+                Spend slow afternoons beside turquoise waters and beautiful
+                coastal landscapes.
+            </p>
+        </div>
+
+        <div class="highlight">
+            <div class="highlight-icon">🛕</div>
+            <h3>Culture & Temples</h3>
+            <p>
+                Discover Bali's temples, traditions and distinctive cultural
+                atmosphere.
+            </p>
+        </div>
+
+        <div class="highlight">
+            <div class="highlight-icon">🌿</div>
+            <h3>Nature</h3>
+            <p>
+                Explore rice terraces, waterfalls, forests and dramatic
+                volcanic landscapes.
+            </p>
+        </div>
+
+        <div class="highlight">
+            <div class="highlight-icon">✨</div>
+            <h3>Island Experiences</h3>
+            <p>
+                Add activities, sightseeing and relaxing experiences based
+                on your travel style.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     EXPERIENCES
+========================= -->
+
+<section class="experiences" id="experience">
+
+<div class="container">
+
+    <div class="eyebrow">
+        Experiences
+    </div>
+
+    <h2 class="section-title">
+        What kind of Bali<br>
+        are you looking for?
+    </h2>
+
+    <div class="experience-grid">
+
+        <article class="experience">
+
+            <div class="experience-image">
+                <img
+                src="https://images.unsplash.com/photo-1539367628448-4bc5c9d171c8?auto=format&fit=crop&w=1000&q=85"
+                alt="Bali beach">
+            </div>
+
+            <div class="experience-body">
+                <h3>Beach Escape</h3>
+                <p>
+                    Beaches, sunsets, ocean views and slow tropical days.
+                </p>
+            </div>
+
+        </article>
+
+
+        <article class="experience">
+
+            <div class="experience-image">
+                <img
+                src="https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1000&q=85"
+                alt="Bali rice terraces">
+            </div>
+
+            <div class="experience-body">
+                <h3>Nature & Adventure</h3>
+                <p>
+                    Waterfalls, rice terraces, viewpoints and outdoor adventures.
+                </p>
+            </div>
+
+        </article>
+
+
+        <article class="experience">
+
+            <div class="experience-image">
+                <img
+                src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=85"
+                alt="Bali temple">
+            </div>
+
+            <div class="experience-body">
+                <h3>Culture & Wellness</h3>
+                <p>
+                    Temples, local culture, wellness experiences and peaceful
+                    surroundings.
+                </p>
+            </div>
+
+        </article>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     PLACES
+========================= -->
+
+<section class="places" id="places">
+
+<div class="container">
+
+    <div class="eyebrow">
+        Bali Inspiration
+    </div>
+
+    <h2 class="section-title">
+        Places that belong<br>
+        on your Bali story.
+    </h2>
+
+    <div class="places-grid">
+
+        <div class="place">
+
+            <img
+            src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1400&q=85"
+            alt="Ubud Bali">
+
+            <div class="place-overlay">
+                <div>
+                    <h3>Ubud</h3>
+                    <p>Culture • Rice terraces • Nature</p>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="place">
+
+            <img
+            src="https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?auto=format&fit=crop&w=1000&q=85"
+            alt="Bali beach">
+
+            <div class="place-overlay">
+                <div>
+                    <h3>Seminyak</h3>
+                    <p>Beach • Dining • Sunset</p>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="place">
+
+            <img
+            src="https://images.unsplash.com/photo-1539367628448-4bc5c9d171c8?auto=format&fit=crop&w=1000&q=85"
+            alt="Bali coast">
+
+            <div class="place-overlay">
+                <div>
+                    <h3>Nusa Dua</h3>
+                    <p>Resorts • Beaches • Relaxation</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     CUSTOM TRIP
+========================= -->
+
+<section class="custom" id="custom">
+
+<div class="container">
+
+<div class="custom-box">
+
+<div>
+
+    <div class="eyebrow">
+        Your Bali. Your Way.
+    </div>
+
+    <h2 class="section-title">
+        Don't choose a package.<br>
+        Create your journey.
+    </h2>
+
+    <p class="section-text">
+        Tell us how you want your Bali holiday to feel and we'll help
+        arrange the details around you.
+    </p>
+
+    <div class="custom-list">
+
+        <div>
+            <span class="check">✓</span>
+            Flights from Kerala
+        </div>
+
+        <div>
+            <span class="check">✓</span>
+            Hotels based on your preference
+        </div>
+
+        <div>
+            <span class="check">✓</span>
+            Airport transfers
+        </div>
+
+        <div>
+            <span class="check">✓</span>
+            Sightseeing and activities
+        </div>
+
+        <div>
+            <span class="check">✓</span>
+            Flexible itinerary
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="custom-actions">
+
+    <div class="custom-card">
+
+        <h3>Let's plan Bali.</h3>
+
+        <p>
+            Share your travel dates, number of travellers and preferred
+            travel style. We'll help you plan the rest.
+        </p>
+
+        <a
+        class="btn"
+        href="https://wa.me/917034066705?text=Hello%20Travel%20Bee,%20I%20want%20to%20plan%20a%20custom%20Bali%20trip.%0A%0ATravel%20dates:%0ATravellers:%0APreferred%20style:"
+        target="_blank">
+            Enquire on WhatsApp
+        </a>
+
+    </div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     SAMPLE ITINERARY
+========================= -->
+
+<section class="itinerary">
+
+<div class="container">
+
+    <div class="eyebrow">
+        Example Journey
+    </div>
+
+    <h2 class="section-title">
+        A sample 5-day<br>
+        Bali rhythm.
+    </h2>
+
+    <p class="section-text">
+        This is only an example. Your actual itinerary can be changed based
+        on your dates, interests and budget.
+    </p>
+
+    <div class="itinerary-grid">
+
+        <div class="day">
+            <div class="day-number">Day 01</div>
+            <h3>Arrival</h3>
+            <p>
+                Airport arrival, transfer and hotel check-in.
+            </p>
+        </div>
+
+        <div class="day">
+            <div class="day-number">Day 02</div>
+            <h3>Ubud</h3>
+            <p>
+                Explore Ubud and surrounding cultural and natural attractions.
+            </p>
+        </div>
+
+        <div class="day">
+            <div class="day-number">Day 03</div>
+            <h3>Nature</h3>
+            <p>
+                Waterfalls, rice terraces or another selected experience.
+            </p>
+        </div>
+
+        <div class="day">
+            <div class="day-number">Day 04</div>
+            <h3>Beach</h3>
+            <p>
+                Enjoy a relaxed coastal day and Bali sunset.
+            </p>
+        </div>
+
+        <div class="day">
+            <div class="day-number">Day 05</div>
+            <h3>Departure</h3>
+            <p>
+                Check-out, transfer to airport and return journey.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     INCLUDES
+========================= -->
+
+<section class="includes">
+
+<div class="container">
+
+    <div class="eyebrow">
+        Trip Details
+    </div>
+
+    <h2 class="section-title">
+        Everything can be<br>
+        arranged around you.
+    </h2>
+
+    <div class="includes-grid">
+
+        <div class="include-box">
+
+            <h3>Can be arranged</h3>
+
+            <ul>
+                <li>International air tickets</li>
+                <li>Hotel accommodation</li>
+                <li>Airport transfers</li>
+                <li>Private or group travel</li>
+                <li>Sightseeing arrangements</li>
+                <li>Selected activities</li>
+                <li>Travel insurance</li>
+                <li>Travel consultancy</li>
+            </ul>
+
+        </div>
+
+
+        <div class="include-box exclude">
+
+            <h3>Important to know</h3>
+
+            <ul>
+                <li>Prices depend on travel dates</li>
+                <li>Hotel category affects the cost</li>
+                <li>Flight availability can change</li>
+                <li>Activities can be customized</li>
+                <li>Visa requirements should be checked</li>
+                <li>Final itinerary is confirmed before booking</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     FAQ
+========================= -->
+
+<section class="faq" id="faq">
+
+<div class="container">
+
+    <div style="text-align:center;">
+
+        <div class="eyebrow">
+            Frequently Asked Questions
+        </div>
+
+        <h2 class="section-title">
+            Before you fly.
+        </h2>
+
+    </div>
+
+
+    <div class="faq-container">
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+                Can I customize my Bali trip?
+                <span>+</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    Yes. Travel Bee can help arrange your Bali holiday around
+                    your preferred dates, hotels, activities, travel style
+                    and budget.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+                Can you arrange flights from Kerala?
+                <span>+</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    Yes. International flight booking is one of the services
+                    offered by Travel Bee Tours & Travels.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+                Can you arrange hotels?
+                <span>+</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    Yes. Hotel arrangements can be included based on your
+                    preferred location, category and budget.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+                Do you arrange airport transfers?
+                <span>+</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    Airport transfers can be included in your customized
+                    travel plan.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+                How do I enquire?
+                <span>+</span>
+            </button>
+
+            <div class="faq-answer">
+                <p>
+                    Contact Travel Bee through WhatsApp, phone or email.
+                    Share your travel dates and requirements and the team
+                    can guide you through the planning process.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     CTA
+========================= -->
+
+<section class="cta">
+
+<div class="container">
+
+<div class="cta-box">
+
+<div class="cta-content">
+
+    <div class="eyebrow">
+        Ready when you are
+    </div>
+
+    <h2>
+        Bali is waiting.
+    </h2>
+
+    <p>
+        Tell us when you want to travel and what kind of Bali experience
+        you have in mind.
+    </p>
+
+    <a
+    href="https://wa.me/917034066705?text=Hello%20Travel%20Bee,%20I%20am%20interested%20in%20a%20Bali%20holiday."
+    target="_blank"
+    class="btn btn-primary"
+    style="margin-top:28px;">
+        Start Planning
+    </a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     CONTACT
+========================= -->
+
+<section class="contact">
+
+<div class="container contact-grid">
+
+<div>
+
+    <div class="eyebrow">
+        Travel Bee Tours & Travels
+    </div>
+
+    <h2 class="section-title">
+        Let's turn your<br>
+        Bali idea into a plan.
+    </h2>
+
+    <p class="section-text">
+        Visit us in Mattannur or contact us directly to discuss your
+        international travel plans.
+    </p>
+
+    <div class="contact-details">
+
+        <div class="contact-item">
+
+            <div class="contact-icon">📍</div>
+
+            <div>
+                <strong>Visit us</strong>
+                <span>S&S Mall, Mattannur, Kerala</span>
+            </div>
+
+        </div>
+
+
+        <div class="contact-item">
+
+            <div class="contact-icon">☎</div>
+
+            <div>
+                <strong>Call us</strong>
+                <span>+91 70340 66705</span>
+                <span>+91 90727 66706</span>
+            </div>
+
+        </div>
+
+
+        <div class="contact-item">
+
+            <div class="contact-icon">✉</div>
+
+            <div>
+                <strong>Email</strong>
+                <span>travelbeemtnr@gmail.com</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="contact-card">
+
+    <h3>Plan your Bali holiday</h3>
+
+    <p>
+        Start with a simple enquiry. No complicated forms.
+    </p>
+
+    <div class="contact-buttons">
+
+        <a
+        href="https://wa.me/917034066705?text=Hello%20Travel%20Bee,%20I%20want%20to%20plan%20a%20Bali%20trip."
+        target="_blank">
+            💬 WhatsApp Us
+        </a>
+
+        <a href="tel:+917034066705">
+            ☎ Call +91 70340 66705
+        </a>
+
+        <a href="mailto:travelbeemtnr@gmail.com">
+            ✉ Send an Email
+        </a>
+
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+<div class="container footer-inner">
+
+<a href="index.html" class="logo">
+
+    <div class="logo-mark">
+        <img src="logo.png" alt="Travel Bee Tours & Travels">
+    </div>
+
+    <div class="logo-text">
+        <strong>TRAVEL BEE</strong>
+        <span>TOURS & TRAVELS</span>
+    </div>
+
+</a>
+
+
+<div class="footer-copy">
+    © 2026 Travel Bee Tours & Travels. All rights reserved.
+</div>
+
+
+<div class="footer-social">
+
+    <a href="https://instagram.com/TRAVELSTRAVELBEETOURS"
+       target="_blank">
+       Instagram
+    </a>
+
+</div>
+
+</div>
+
+</footer>
+
+
+<!-- =========================
+     WHATSAPP
+========================= -->
+
+<a
+href="https://wa.me/917034066705?text=Hello%20Travel%20Bee,%20I%20am%20interested%20in%20a%20Bali%20holiday."
+target="_blank"
+class="whatsapp"
+aria-label="WhatsApp">
+    ☎
+</a>
+
+
+<script>
+
+/* =========================
+   HEADER SCROLL
+========================= */
+
+const header = document.getElementById("header");
+
+window.addEventListener("scroll", () => {
+
+    if(window.scrollY > 50){
+        header.classList.add("scrolled");
+    }else{
+        header.classList.remove("scrolled");
+    }
+
+});
+
+
+/* =========================
+   MOBILE MENU
+========================= */
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+
+    navLinks.classList.toggle("active");
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+    });
+
+});
+
+
+/* =========================
+   FAQ
+========================= */
+
+document.querySelectorAll(".faq-question").forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        const item = button.parentElement;
+
+        document.querySelectorAll(".faq-item").forEach(other => {
+
+            if(other !== item){
+                other.classList.remove("active");
+            }
+
+        });
+
+        item.classList.toggle("active");
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
